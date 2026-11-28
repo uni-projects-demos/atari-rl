@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Inapakia michezo iliyosajiliwa…",
   "app.catalogRequestFailed": "Ombi la katalogi limeshindwa ({status})",
   "header.actions": "Vitendo vya tovuti",
@@ -29,7 +29,7 @@
   "arena.reset": "Weka upya",
   "arena.controls": "Vidhibiti",
   "arena.move": "Sogea",
-  "arena.fireServe": "Fyatua / serve",
+  "arena.fireServe": "Fyatua / anza kwa kupiga mpira",
   "arena.steps": "Hatua",
   "arena.action": "Kitendo",
   "status.noModel": "Hakuna modeli",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modeli I",
   "arena.modelII": "Modeli II",
   "arena.loaded": "Imepakiwa",
-  "seo.tab.home": "Atari Arena | Tathmini modeli na ucheze",
+  "seo.tab.home": "Atari RL | Tathmini modeli na ucheze",
   "seo.tab.game": "Cheza {game} | {app}"
 }

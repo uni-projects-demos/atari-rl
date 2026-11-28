@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Hleð skráðum leikjum…",
   "app.catalogRequestFailed": "Beiðni um leikjaskrá mistókst ({status})",
   "header.actions": "Aðgerðir vefs",
@@ -13,8 +13,8 @@
   "mode.left": "Vinstri",
   "mode.right": "Hægri",
   "mode.model": "Líkan",
-  "mode.user": "Notanda",
-  "mode.game": "Leik",
+  "mode.user": "Notandi",
+  "mode.game": "Leikur",
   "library.availableGames": "Tiltækir leikir",
   "library.unavailable": "Ekki tiltækt",
   "library.play": "Spila",
@@ -29,7 +29,7 @@
   "arena.reset": "Endurstilla",
   "arena.controls": "Stýringar",
   "arena.move": "Hreyfa",
-  "arena.fireServe": "Skjóta / gefa",
+  "arena.fireServe": "Skjóta / gefa upp",
   "arena.steps": "Skref",
   "arena.action": "Aðgerð",
   "status.noModel": "Ekkert líkan",
@@ -59,6 +59,6 @@
   "arena.modelI": "Líkan I",
   "arena.modelII": "Líkan II",
   "arena.loaded": "Hlaðið",
-  "seo.tab.home": "Atari Arena | Metið líkön og spilið",
+  "seo.tab.home": "Atari RL | Metið líkön og spilið",
   "seo.tab.game": "Spilaðu {game} | {app}"
 }

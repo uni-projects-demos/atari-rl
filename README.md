@@ -1,14 +1,23 @@
-# Atari Arena
+# Atari Reinforcement Learning (RL)
 
-Evaluate & play trained models against Atari game engines, users & other models. Supports user vs game mode.
+Evaluate & play trained RL models against Atari game engines, users & other models. Supports user vs game mode.
 
-## Install
+- Boxing
+- Breakout
+- Ice Hockey
+- Pong
+- River Raid
+- Seaquest
+- Space Invaders
+- Tennis
+
+# Install
 
 ```bash
-npm ci
+npm install
 ```
 
-## Dev
+# Dev
 
 Serverless - Rust:
 
@@ -16,13 +25,13 @@ Serverless - Rust:
 npm run dev:browser
 ```
 
-With [atari-arena-api](https://github.com/uni-projects-demos/atari-arena-api) - Python:
+With [atari-rl-api](https://github.com/uni-projects-demos/atari-rl-api) - Python:
 
 ```bash
 npm run dev
 ```
 
-## Build
+# Build
 
 Serverless - Rust:
 
@@ -31,16 +40,16 @@ npm run build:browser
 npm run preview
 ```
 
-With [atari-arena-api](https://github.com/uni-projects-demos/atari-arena-api) - Python:
+With [atari-rl-api](https://github.com/uni-projects-demos/atari-rl-api) - Python:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Contribute
+# Contribute
 
-Before making a Pull Request, ensure it addresses an Issue, and verify the branch passes:
+Before making an Issue-linked Pull Request, verify it passes CI checks:
 
 ```bash
 npm run verify:fix

@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Läser in registrerade spel…",
   "app.catalogRequestFailed": "Katalogbegäran misslyckades ({status})",
   "header.actions": "Webbplatsåtgärder",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modell I",
   "arena.modelII": "Modell II",
   "arena.loaded": "Inläst",
-  "seo.tab.home": "Atari Arena | Utvärdera modeller och spela",
+  "seo.tab.home": "Atari RL | Utvärdera modeller och spela",
   "seo.tab.game": "Spela {game} | {app}"
 }

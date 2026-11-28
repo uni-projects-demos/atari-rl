@@ -166,7 +166,7 @@ impl Graph {
     pub fn encode(self) -> Vec<u8> {
         Model {
             ir_version: 8,
-            producer_name: "atari-arena".into(),
+            producer_name: "atari-rl".into(),
             graph: Some(self),
             opset_import: vec![OperatorSet {
                 domain: String::new(),

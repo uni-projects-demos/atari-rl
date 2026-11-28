@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "ਰਜਿਸਟਰ ਕੀਤੀਆਂ ਗੇਮਾਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ…",
   "app.catalogRequestFailed": "ਕੈਟਾਲਾਗ ਬੇਨਤੀ ਅਸਫਲ ({status})",
   "header.actions": "ਸਾਈਟ ਕਾਰਵਾਈਆਂ",
@@ -58,7 +58,7 @@
   "games.space_invaders.label": "Atari Space Invaders",
   "arena.modelI": "ਮਾਡਲ I",
   "arena.modelII": "ਮਾਡਲ II",
-  "arena.loaded": "ਲੋਡ",
-  "seo.tab.home": "Atari Arena | ਮਾਡਲਾਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ ਅਤੇ ਖੇਡੋ",
+  "arena.loaded": "ਲੋਡ ਹੋ ਗਿਆ",
+  "seo.tab.home": "Atari RL | ਮਾਡਲਾਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ ਅਤੇ ਖੇਡੋ",
   "seo.tab.game": "{game} ਖੇਡੋ | {app}"
 }

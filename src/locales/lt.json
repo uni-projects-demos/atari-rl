@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Įkeliami užregistruoti žaidimai…",
   "app.catalogRequestFailed": "Katalogo užklausa nepavyko ({status})",
   "header.actions": "Svetainės veiksmai",
@@ -13,8 +13,8 @@
   "mode.left": "Kairė",
   "mode.right": "Dešinė",
   "mode.model": "Modelis",
-  "mode.user": "Naudotoją",
-  "mode.game": "Žaidimą",
+  "mode.user": "Naudotojas",
+  "mode.game": "Žaidimas",
   "library.availableGames": "Galimi žaidimai",
   "library.unavailable": "Nepasiekiama",
   "library.play": "Žaisti",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modelis I",
   "arena.modelII": "Modelis II",
   "arena.loaded": "Įkelta",
-  "seo.tab.home": "Atari Arena | Vertink modelius ir žaisk",
+  "seo.tab.home": "Atari RL | Vertink modelius ir žaisk",
   "seo.tab.game": "Žaisk {game} | {app}"
 }

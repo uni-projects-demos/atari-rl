@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-26.04
 
     env:
-      ARENA_RUNTIME: ${{ vars.ARENA_RUNTIME || (vars.API_URL && 'python' || 'browser') }}
+      APP_RUNTIME: ${{ vars.APP_RUNTIME || (vars.API_URL && 'python' || 'browser') }}
 
     steps:
       - name: Checkout
@@ -35,31 +35,27 @@ jobs:
         run: npm ci
 
       - name: Install Rust
-        if: env.ARENA_RUNTIME == 'browser'
         uses: dtolnay/rust-toolchain@stable
         with:
           targets: wasm32-unknown-unknown
+          components: rustfmt,clippy
 
       - name: Install WASM
-        if: env.ARENA_RUNTIME == 'browser'
         run: cargo install wasm-bindgen-cli --locked --version 0.2.130
 
       - name: Verify
-        run: npm run verify:all
+        run: npm run verify
 
       - name: Build
         env:
           GITHUB_REPO: ${{ github.repository }}
           VITE_API_URL: ${{ vars.API_URL }}
           VITE_WS_URL: ${{ vars.WS_URL }}
-          VITE_RUNTIME: ${{ env.ARENA_RUNTIME }}
+          VITE_RUNTIME: ${{ env.APP_RUNTIME }}
           VITE_BROWSER_DEVICE: ${{ vars.BROWSER_DEVICE || 'wasm' }}
         run: |
-          if [ "$ARENA_RUNTIME" = "browser" ]; then
-            node engine/tools/vite.mjs pages
-          else
-            npm run build:pages
-          fi
+          npm run build:wasm
+          npm run build -- --mode pages
 
       - name: Config
         uses: actions/configure-pages@v6

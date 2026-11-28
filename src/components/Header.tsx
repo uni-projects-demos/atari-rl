@@ -5,14 +5,14 @@ import LangDialog from "./LangDialog";
 import { Button } from "./ui/button";
 
 interface HeaderProps {
-  activeGame: boolean;
-  arenaRunning: boolean;
+  isActiveGame: boolean;
+  isArenaRunning: boolean;
   onBack: () => void;
 }
 
 const REPO_URL: string = "https://github.com/uni-projects-demos/atari-model-arena-ui/";
 
-export default function Header({ activeGame, arenaRunning, onBack }: HeaderProps): JSX.Element {
+export default function Header({ isActiveGame, isArenaRunning, onBack }: HeaderProps): JSX.Element {
   const { t, locale } = useI18n();
   const langDialogRef: RefObject<HTMLDialogElement | null> = useRef<HTMLDialogElement>(null);
   const langButtonRef: RefObject<HTMLButtonElement | null> = useRef<HTMLButtonElement>(null);
@@ -26,13 +26,13 @@ export default function Header({ activeGame, arenaRunning, onBack }: HeaderProps
   return (
     <>
       <div className="header-actions" role="toolbar" aria-label={t("header.actions")}>
-        {activeGame && (
+        {isActiveGame && (
           <Button
             type="button"
             variant="outline"
             className="arena-back-header"
             onClick={onBack}
-            disabled={arenaRunning}
+            disabled={isArenaRunning}
           >
             <ArrowIcon direction="left" />
             <span>{t("arena.back")}</span>

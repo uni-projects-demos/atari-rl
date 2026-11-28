@@ -1,11 +1,11 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Cargando juegos registrados…",
   "app.catalogRequestFailed": "La solicitud del catálogo falló ({status})",
   "header.actions": "Acciones del sitio",
   "i18n.language": "Idioma",
   "i18n.close": "Cerrar",
-  "i18n.searchLanguages": "Idiomas de búsqueda",
+  "i18n.searchLanguages": "Buscar idiomas",
   "i18n.noLanguagesFound": "No se encontraron idiomas",
   "repository.open": "Abrir repositorio de GitHub",
   "mode.title": "Modo de juego",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modelo I",
   "arena.modelII": "Modelo II",
   "arena.loaded": "Cargado",
-  "seo.tab.home": "Atari Arena | Evalúa modelos y juega",
+  "seo.tab.home": "Atari RL | Evalúa modelos y juega",
   "seo.tab.game": "Juega a {game} | {app}"
 }

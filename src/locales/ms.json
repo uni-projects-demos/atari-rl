@@ -1,10 +1,10 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Memuatkan permainan berdaftar…",
   "app.catalogRequestFailed": "Permintaan katalog gagal ({status})",
   "header.actions": "Tindakan laman",
   "i18n.language": "Bahasa",
-  "i18n.close": "tutup",
+  "i18n.close": "Tutup",
   "i18n.searchLanguages": "Cari bahasa",
   "i18n.noLanguagesFound": "Tiada bahasa ditemui",
   "repository.open": "Buka repositori GitHub",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Dimuatkan",
-  "seo.tab.home": "Atari Arena | Nilai model dan bermain",
+  "seo.tab.home": "Atari RL | Nilai model dan bermain",
   "seo.tab.game": "Main {game} | {app}"
 }

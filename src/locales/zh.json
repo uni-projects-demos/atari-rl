@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "正在加载已注册的游戏…",
   "app.catalogRequestFailed": "目录请求失败（{status}）",
   "header.actions": "网站操作",
@@ -59,6 +59,6 @@
   "arena.modelI": "模型 I",
   "arena.modelII": "模型 II",
   "arena.loaded": "已加载",
-  "seo.tab.home": "Atari Arena | 评估模型并畅玩游戏",
+  "seo.tab.home": "Atari RL | 评估模型并畅玩游戏",
   "seo.tab.game": "畅玩{game} | {app}"
 }

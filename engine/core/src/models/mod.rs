@@ -1,7 +1,7 @@
 mod onnx;
 mod torch;
 
-use crate::{ArenaError, Result};
+use crate::{ErrorRL, Result};
 use onnx::{Attribute, Graph};
 use serde::{Deserialize, Serialize};
 use std::{collections::BTreeSet, fmt::Display};
@@ -178,6 +178,6 @@ fn parameters(
     graph.floats(&format!("{name}_bias"), &[shape[0]], &bias);
     Ok(())
 }
-fn invalid(msg: impl Display) -> ArenaError {
-    ArenaError::Inference(format!("Unsupported Atari checkpoint: {msg}"))
+fn invalid(msg: impl Display) -> ErrorRL {
+    ErrorRL::Inference(format!("Unsupported Atari checkpoint: {msg}"))
 }

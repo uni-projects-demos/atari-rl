@@ -3,6 +3,7 @@ import { loadCatalog } from "./backend";
 import Header from "./components/Header";
 import { useI18n } from "./i18n";
 import { fetchCatalog } from "./lib/api";
+import { gameLabelKey } from "./lib/catalog";
 import { modeSides } from "./lib/modes";
 import { buildURL, DEFAULT_MODE, type RouteState, routeFromLoc } from "./lib/routing";
 import ArenaPage from "./pages/ArenaPage";
@@ -48,20 +49,18 @@ export default function App(): JSX.Element {
   const { t } = useI18n();
   const [info, setInfo] = useState<ResCatalog | null>(null);
   const [isBackEndAvailable, setIsBackEndAvailable] = useState(false);
-  const [arenaRunning, setArenaRunning] = useState(false);
+  const [isArenaRunning, setIsArenaRunning] = useState(false);
   const [route, setRoute] = useState<RouteState>(routeFromLoc);
   const activeGame: GameInfo | null =
     info && route.gameKey
       ? (info.games.find(({ key }: GameInfo): boolean => key === route.gameKey) ?? null)
       : null;
-  const gameLabelKey: string | undefined =
-    activeGame?.key === "ice_hockey" ? "icehockey" : activeGame?.key;
   const pageTitle: string = activeGame
-    ? t(`games.${gameLabelKey}.label`, undefined, activeGame.label)
+    ? t(`games.${gameLabelKey(activeGame.key)}.label`, undefined, activeGame.label)
     : t("app.title");
   const tabTitle: string = activeGame
-    ? t("seo.tab.game", { game: pageTitle, app: t("app.title") }, `${pageTitle} | Atari Arena`)
-    : t("seo.tab.home", undefined, "Atari Arena | Eval & play models");
+    ? t("seo.tab.game", { game: pageTitle, app: t("app.title") }, `${pageTitle} | Atari RL`)
+    : t("seo.tab.home", undefined, "Atari RL | Eval & Play");
 
   useEffect((): void => {
     document.title = tabTitle;
@@ -80,8 +79,10 @@ export default function App(): JSX.Element {
   useEffect((): (() => void) => {
     const syncRoute: () => void = (): void => setRoute(routeFromLoc());
     window.addEventListener("popstate", syncRoute);
+    window.addEventListener("hashchange", syncRoute);
     return (): void => {
       window.removeEventListener("popstate", syncRoute);
+      window.removeEventListener("hashchange", syncRoute);
     };
   }, []);
 
@@ -143,7 +144,7 @@ export default function App(): JSX.Element {
           <h1>{pageTitle}</h1>
         </div>
 
-        <Header activeGame={Boolean(activeGame)} arenaRunning={arenaRunning} onBack={back} />
+        <Header isActiveGame={Boolean(activeGame)} isArenaRunning={isArenaRunning} onBack={back} />
       </header>
 
       {activeGame ? (
@@ -153,7 +154,7 @@ export default function App(): JSX.Element {
           requestedMode={route.modeKey}
           onCatalogRefresh={refreshInfo}
           isBackEndAvailable={isBackEndAvailable}
-          onRunningChange={setArenaRunning}
+          onRunningChange={setIsArenaRunning}
         />
       ) : (
         <LandingPage

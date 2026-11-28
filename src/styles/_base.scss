@@ -1,4 +1,10 @@
-@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("../assets/press-start-2p/PressStart2P-Regular.ttf?inline") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
 
 :root {
   color-scheme: dark;
@@ -105,7 +111,7 @@ kbd,
 
 body {
   min-width: 320px;
-  min-height: 100vh;
+  min-height: 100dvh;
   margin: 0;
   background: radial-gradient(circle at 50% -20%, var(--page-glow) 0, var(--background) 42%);
   color: var(--foreground);
@@ -159,7 +165,7 @@ h2 {
 
 .backend-shell.loading {
   display: grid;
-  min-height: 100vh;
+  min-height: 100dvh;
   place-content: center;
   justify-items: center;
   color: var(--muted);
@@ -178,4 +184,13 @@ h2 {
   to {
     transform: rotate(360deg);
   }
+}
+
+.seo-noscript {
+  width: min(1440px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 16px 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.65;
 }

@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Kulayishwa imidlalo lebhalisiwe…",
   "app.catalogRequestFailed": "Sicelo sekhathalogi sehlulekile ({status})",
   "header.actions": "Tento tesayithi",
@@ -8,7 +8,7 @@
   "i18n.searchLanguages": "Funa tilwimi",
   "i18n.noLanguagesFound": "Kute lulwimi lolutfolakele",
   "repository.open": "Vula i-GitHub repository",
-  "mode.title": "Umdlalo Imodi",
+  "mode.title": "Indlela yekudlala",
   "mode.vs": "vs",
   "mode.left": "Sancele",
   "mode.right": "Sokudla",
@@ -29,7 +29,7 @@
   "arena.reset": "Setha kabusha",
   "arena.controls": "Tilawuli",
   "arena.move": "Nyakata",
-  "arena.fireServe": "Dubula / phaka",
+  "arena.fireServe": "Dubula / cala ngekushaya libhola",
   "arena.steps": "Tinyatselo",
   "arena.action": "Sento",
   "status.noModel": "Kute imodeli",
@@ -58,7 +58,7 @@
   "games.space_invaders.label": "Atari Space Invaders",
   "arena.modelI": "Imodeli I",
   "arena.modelII": "Imodeli II",
-  "arena.loaded": "Layisha",
-  "seo.tab.home": "Atari Arena | Imidlalo lekhona",
-  "seo.tab.game": "{game} | Dlala | {app}"
+  "arena.loaded": "Ilayishiwe",
+  "seo.tab.home": "Atari RL | Hlola timodeli bese uyadlala",
+  "seo.tab.game": "Dlala {game} | {app}"
 }

@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Yn llwytho gemau cofrestredig…",
   "app.catalogRequestFailed": "Methodd cais y catalog ({status})",
   "header.actions": "Gweithredoedd y safle",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Wedi llwytho",
-  "seo.tab.home": "Atari Arena | Gwerthuso modelau a chwarae",
+  "seo.tab.home": "Atari RL | Gwerthuso modelau a chwarae",
   "seo.tab.game": "Chwarae {game} | {app}"
 }

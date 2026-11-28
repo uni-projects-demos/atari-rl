@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Go laisiwa metshameko e e kwadisitsweng…",
   "app.catalogRequestFailed": "Kopo ya khataloko e paletswe ({status})",
   "header.actions": "Ditiro tsa saete",
@@ -29,7 +29,7 @@
   "arena.reset": "Simolola sesha",
   "arena.controls": "Ditaolo",
   "arena.move": "Tsamaya",
-  "arena.fireServe": "Thunya / direla",
+  "arena.fireServe": "Thunya / simolola ka go itaya bolo",
   "arena.steps": "Dikgato",
   "arena.action": "Tiro",
   "status.noModel": "Ga go motlolo",
@@ -40,7 +40,7 @@
   "status.resetting": "Go simololwa sesha…",
   "status.stopped": "E emisitswe",
   "status.error": "Phoso",
-  "error.backendStart": "Backend ga e a kgona go simolola motshameko ono.",
+  "error.backendStart": "Motshameko ono o ne o sa kgone go simolola.",
   "error.modelLoad": "Go laisa motlolo go paletswe",
   "error.upload": "Go tsenya go paletswe",
   "error.game": "Phoso ya motshameko",
@@ -58,7 +58,7 @@
   "games.space_invaders.label": "Atari Space Invaders",
   "arena.modelI": "Motlolo I",
   "arena.modelII": "Motlolo II",
-  "arena.loaded": "Laisa",
-  "seo.tab.home": "Atari Arena | Metshameko e e leng teng",
-  "seo.tab.game": "{game} | Tshameka | {app}"
+  "arena.loaded": "E laisitswe",
+  "seo.tab.home": "Atari RL | Sekaseka metlolo mme o tshameke",
+  "seo.tab.game": "Tshameka {game} | {app}"
 }

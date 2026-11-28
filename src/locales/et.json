@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Registreeritud mängude laadimine…",
   "app.catalogRequestFailed": "Kataloogipäring nurjus ({status})",
   "header.actions": "Saidi toimingud",
@@ -59,6 +59,6 @@
   "arena.modelI": "Mudel I",
   "arena.modelII": "Mudel II",
   "arena.loaded": "Laaditud",
-  "seo.tab.home": "Atari Arena | Hinda mudeleid ja mängi",
+  "seo.tab.home": "Atari RL | Hinda mudeleid ja mängi",
   "seo.tab.game": "Mängi {game} | {app}"
 }

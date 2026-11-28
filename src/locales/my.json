@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "မှတ်ပုံတင်ထားသောဂိမ်းများကို တင်နေသည်…",
   "app.catalogRequestFailed": "ကက်တလောက် တောင်းဆိုမှု မအောင်မြင်ပါ ({status})",
   "header.actions": "ဆိုက် လုပ်ဆောင်ချက်များ",
@@ -40,7 +40,7 @@
   "status.resetting": "ပြန်လည်သတ်မှတ်နေသည်…",
   "status.stopped": "ရပ်ထားသည်",
   "status.error": "အမှား",
-  "error.backendStart": "Backend သည် ဤပွဲစဉ်ကို မစတင်နိုင်ပါ။",
+  "error.backendStart": "ဤပွဲစဉ်ကို မစတင်နိုင်ခဲ့ပါ။",
   "error.modelLoad": "မော်ဒယ်တင်မှု မအောင်မြင်ပါ",
   "error.upload": "အပ်လုဒ် မအောင်မြင်ပါ",
   "error.game": "ဂိမ်းအမှား",
@@ -59,6 +59,6 @@
   "arena.modelI": "မော်ဒယ် I",
   "arena.modelII": "မော်ဒယ် II",
   "arena.loaded": "တင်ပြီး",
-  "seo.tab.home": "Atari Arena | မော်ဒယ်များကို အကဲဖြတ်ပြီး ကစားပါ",
+  "seo.tab.home": "Atari RL | မော်ဒယ်များကို အကဲဖြတ်ပြီး ကစားပါ",
   "seo.tab.game": "{game} ကစားပါ | {app}"
 }

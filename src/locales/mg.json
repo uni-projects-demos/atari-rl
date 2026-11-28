@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Mampakatra ireo lalao voasoratra…",
   "app.catalogRequestFailed": "Tsy nahomby ny fangatahana katalaogy ({status})",
   "header.actions": "Hetsika amin’ny tranonkala",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modely I",
   "arena.modelII": "Modely II",
   "arena.loaded": "Voapetraka",
-  "seo.tab.home": "Atari Arena | Lalao misy",
-  "seo.tab.game": "{game} | Hilalao | {app}"
+  "seo.tab.home": "Atari RL | Tombano ny modely ary milalaova",
+  "seo.tab.game": "Milalaova {game} | {app}"
 }

@@ -1,5 +1,5 @@
 use crate::{
-    ArenaError, ColorSwap, FramePadding, FrameRect, GrayscaleOrder, InputSpec, PolicyView, Result,
+    ColorSwap, ErrorRL, FramePadding, FrameRect, GrayscaleOrder, InputSpec, PolicyView, Result,
 };
 use serde::{Deserialize, Serialize};
 use std::collections::VecDeque;
@@ -36,7 +36,7 @@ impl Observation {
             || self.rgb.len() != self.width as usize * self.height as usize * RGB_CHANNELS
             || (!self.ram.is_empty() && self.ram.len() != RAM_BYTES)
         {
-            return Err(ArenaError::Emulator(
+            return Err(ErrorRL::Emulator(
                 "Expected a bounded H×W×3 RGB frame".into(),
             ));
         }
@@ -57,7 +57,6 @@ impl Observation {
         }
         dest
     }
-    /// Presentation changes apply only to the RGBA copy sent to the UI.
     pub fn display_rgba(&self, unmirror_regions: &[FrameRect]) -> Result<Vec<u8>> {
         let mut dest: Vec<u8> = self.rgba();
         for region in unmirror_regions {
@@ -136,7 +135,7 @@ impl FrameStack {
     pub fn push_into(&mut self, frame: &Observation, vals: &mut Vec<f32>) -> Result<()> {
         frame.validate()?;
         if !self.cfg.is_valid() {
-            return Err(ArenaError::Configuration(
+            return Err(ErrorRL::Configuration(
                 "Invalid model input specification".into(),
             ));
         }
@@ -235,7 +234,6 @@ impl Preprocessor {
             } else {
                 (pixels, RGB_CHANNELS)
             };
-        // The plan was prepared above and retains identical OpenCV accumulation order.
         let plan: &ResizePlan = self.plan.as_ref().expect("Resize plan was prepared");
         if channels == RGB_CHANNELS {
             resize_channels(pixels, plan, channels, &mut self.rows, &mut self.resized);
@@ -317,8 +315,6 @@ fn grayscale_into(pixels: &[u8], order: GrayscaleOrder, dest: &mut Vec<u8>) {
     );
 }
 fn grayscale(pixel: &[u8], order: GrayscaleOrder) -> u8 {
-    // Keep legacy policy coefficients; use OpenCV's 15-bit RGB conversion
-    // for the resize-then-grayscale pipeline used by Sample Factory.
     let (red, green, blue, shift): (u32, u32, u32, u32) = match order {
         GrayscaleOrder::BeforeResize => (4899, 9617, 1868, 14),
         GrayscaleOrder::AfterResize => (9798, 19235, 3735, 15),

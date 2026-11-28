@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Po ngarkohen lojërat e regjistruara…",
   "app.catalogRequestFailed": "Kërkesa e katalogut dështoi ({status})",
   "header.actions": "Veprimet e sajtit",
@@ -13,8 +13,8 @@
   "mode.left": "Majtas",
   "mode.right": "Djathtas",
   "mode.model": "Model",
-  "mode.user": "Përdoruesit",
-  "mode.game": "Lojës",
+  "mode.user": "Përdorues",
+  "mode.game": "Lojë",
   "library.availableGames": "Lojëra të disponueshme",
   "library.unavailable": "E padisponueshme",
   "library.play": "Luaj",
@@ -47,7 +47,7 @@
   "error.noTrainedModel": "Nuk ka model të trajnuar të disponueshëm.",
   "score.model": "MODEL",
   "score.you": "JU",
-  "score.game": "LOJA",
+  "score.game": "LOJË",
   "score.left": "MAJTAS",
   "score.right": "DJATHTAS",
   "games.pong.label": "Atari Pong",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "U ngarkua",
-  "seo.tab.home": "Atari Arena | Vlerëso modelet dhe luaj",
+  "seo.tab.home": "Atari RL | Vlerëso modelet dhe luaj",
   "seo.tab.game": "Luaj {game} | {app}"
 }

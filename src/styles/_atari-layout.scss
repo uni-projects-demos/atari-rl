@@ -43,6 +43,11 @@
   transform: translateY(-50%);
 }
 
+.arena-back-header {
+  align-items: center;
+  gap: 8px;
+}
+
 .arena-back-header:not(:disabled):active {
   transform: translateY(calc(-50% + 1px));
 }
@@ -200,11 +205,6 @@
   height: 1.35em;
 }
 
-.arena-back-header {
-  align-items: center;
-  gap: 8px;
-}
-
 .arena-back-header > .direction-arrow-icon {
   width: 18px;
   height: 18px;
@@ -270,6 +270,16 @@
   width: 100%;
 }
 
+.model-upload-trigger:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.model-section .model-value-row > .ui-button {
+  padding-inline: clamp(7px, 0.8vw, 16px);
+  white-space: nowrap;
+}
+
 .backend-shell[data-view="game"] .ui-button,
 .backend-shell[data-view="game"] .model-upload-trigger {
   color: #fff4ce;
@@ -283,6 +293,10 @@
 .backend-shell[data-view="game"] .ui-button:not(:disabled):hover,
 .backend-shell[data-view="game"] .model-upload-trigger:hover:not(.is-disabled) {
   background: linear-gradient(180deg, #e64c3f 0%, #b62a29 56%, #8f1b21 100%);
+}
+
+.arena-sidebar .controls-card {
+  flex: none;
 }
 
 .model-value-row {
@@ -303,10 +317,6 @@
 }
 .model-file-input:disabled {
   cursor: not-allowed;
-}
-.model-upload-trigger:focus-within {
-  outline: 2px solid var(--focus);
-  outline-offset: 2px;
 }
 .model-upload-notice {
   margin: 0;
@@ -343,9 +353,6 @@
   min-width: 0;
   min-height: 0;
   gap: 8px;
-}
-.arena-sidebar .controls-card {
-  flex: none;
 }
 .score-graph-card {
   flex: 1 1 0;
@@ -447,8 +454,4 @@
   font-size: clamp(0.56rem, 0.75vw, 0.78rem);
   line-height: 1.4;
   overflow-wrap: anywhere;
-}
-.model-section .model-value-row > .ui-button {
-  padding-inline: clamp(7px, 0.8vw, 16px);
-  white-space: nowrap;
 }

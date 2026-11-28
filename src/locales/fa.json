@@ -1,11 +1,11 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "در حال بارگیری بازی‌های ثبت‌شده…",
   "app.catalogRequestFailed": "درخواست فهرست ناموفق بود ({status})",
   "header.actions": "عملیات سایت",
   "i18n.language": "زبان",
   "i18n.close": "بستن",
-  "i18n.searchLanguages": "جستجوی زبان ها",
+  "i18n.searchLanguages": "جست‌وجوی زبان‌ها",
   "i18n.noLanguagesFound": "هیچ زبانی یافت نشد",
   "repository.open": "باز کردن مخزن GitHub",
   "mode.title": "حالت بازی",
@@ -59,6 +59,6 @@
   "arena.modelI": "مدل I",
   "arena.modelII": "مدل II",
   "arena.loaded": "بارگذاری شد",
-  "seo.tab.home": "Atari Arena | ارزیابی مدل‌ها و بازی",
+  "seo.tab.home": "Atari RL | ارزیابی مدل‌ها و بازی",
   "seo.tab.game": "بازی {game} | {app}"
 }

@@ -1,5 +1,5 @@
 use crate::frame::RAM_BYTES;
-use crate::{ArenaError, PlayerSlot, Result, Side};
+use crate::{ErrorRL, PlayerSlot, Result, Side};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeSet;
 use ts_rs::TS;
@@ -49,7 +49,7 @@ impl Scoring {
                 let reward: f64 = rewards
                     .first()
                     .copied()
-                    .ok_or_else(|| ArenaError::Emulator("Missing score reward".into()))?;
+                    .ok_or_else(|| ErrorRL::Emulator("Missing score reward".into()))?;
                 if reward > 0.0 {
                     scores[index(*positive)] += reward;
                 } else {
@@ -60,7 +60,7 @@ impl Scoring {
                 for slot in players {
                     let reward: &f64 = rewards
                         .get(slot.agent_index)
-                        .ok_or_else(|| ArenaError::Emulator("Missing player reward".into()))?;
+                        .ok_or_else(|| ErrorRL::Emulator("Missing player reward".into()))?;
                     scores[index(slot.side)] += reward.max(0.0);
                 }
             }
@@ -85,9 +85,7 @@ impl Scoring {
                 || addresses[0] == addresses[1]
                 || vals.len() != overrides.len()
             {
-                return Err(ArenaError::Configuration(
-                    "Invalid RAM score counters".into(),
-                ));
+                return Err(ErrorRL::Configuration("Invalid RAM score counters".into()));
             }
         }
         Ok(())
@@ -99,13 +97,13 @@ impl Scoring {
             overrides,
         }: &Self = self
         else {
-            return Err(ArenaError::Configuration("Expected RAM scoring".into()));
+            return Err(ErrorRL::Configuration("Expected RAM scoring".into()));
         };
         let mut scores: [f64; 2] = [0.0; 2];
         for (score, &address) in scores.iter_mut().zip(addresses) {
             let &val: &u8 = ram
                 .get(usize::from(address))
-                .ok_or_else(|| ArenaError::Emulator("Missing score RAM".into()))?;
+                .ok_or_else(|| ErrorRL::Emulator("Missing score RAM".into()))?;
             let decoded: u32 = if let Some(special) = overrides
                 .iter()
                 .find(|counter: &&CounterOverride| counter.value == val)
@@ -118,7 +116,7 @@ impl Scoring {
                         u32::from(val >> 4) * 10 + u32::from(val & 15)
                     }
                     CounterEncoding::Bcd => {
-                        return Err(ArenaError::Emulator("Invalid BCD score".into()));
+                        return Err(ErrorRL::Emulator("Invalid BCD score".into()));
                     }
                 }
             };

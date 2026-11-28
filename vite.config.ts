@@ -4,7 +4,7 @@ import { type ConfigEnv, defineConfig, loadEnv } from "vite";
 
 export default defineConfig(({ mode }: ConfigEnv) => {
   const env: Record<string, string> = loadEnv(mode, process.cwd(), "");
-  const repo: string = env.GITHUB_REPO?.split("/").at(-1) ?? "atari-arena";
+  const repo: string = env.GITHUB_REPO?.split("/").at(-1) ?? "atari-rl";
   const isPages: boolean = mode === "pages";
 
   return {

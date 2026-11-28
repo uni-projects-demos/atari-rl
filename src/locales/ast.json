@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Cargando xuegos rexistraos…",
   "app.catalogRequestFailed": "Falló la solicitú del catálogu ({status})",
   "header.actions": "Aiciones del sitiu",
@@ -58,7 +58,7 @@
   "games.space_invaders.label": "Atari Space Invaders",
   "arena.modelI": "Modelu I",
   "arena.modelII": "Modelu II",
-  "arena.loaded": "Cargar",
-  "seo.tab.home": "Atari Arena | Xuegos disponibles",
-  "seo.tab.game": "{game} | Xugar | {app}"
+  "arena.loaded": "Cargáu",
+  "seo.tab.home": "Atari RL | Evalúa modelos y xuega",
+  "seo.tab.game": "Xuega a {game} | {app}"
 }

@@ -28,13 +28,9 @@ function run(cmd, args, env = {}) {
 
 await mkdir(out, { recursive: true });
 
-run(
-  "cargo",
-  ["test", "--locked", "--manifest-path", manifestPath, "-p", "atari-arena-engine-core"],
-  {
-    TS_RS_EXPORT_DIR: gen,
-  },
-);
+run("cargo", ["test", "--locked", "--manifest-path", manifestPath, "-p", "atari-rl-engine-core"], {
+  TS_RS_EXPORT_DIR: gen,
+});
 
 const types = (await readdir(gen))
   .filter((name) => name.endsWith(".ts") && name !== "index.ts")
@@ -54,7 +50,7 @@ run("cargo", [
   "--manifest-path",
   manifestPath,
   "-p",
-  "atari-arena-engine-core",
+  "atari-rl-engine-core",
   "--bin",
   "manifest",
   "--",
@@ -71,7 +67,7 @@ run("cargo", [
   "--target",
   "wasm32-unknown-unknown",
   "-p",
-  "atari-arena-engine-wasm",
+  "atari-rl-engine-wasm",
 ]);
 
 const meta = spawnSync(
@@ -94,14 +90,14 @@ if (meta.status !== 0) {
 const target = JSON.parse(meta.stdout).target_directory;
 
 run("wasm-bindgen", [
-  join(target, "wasm32-unknown-unknown/release/arena_wasm.wasm"),
+  join(target, "wasm32-unknown-unknown/release/rl_wasm.wasm"),
   "--target",
   "web",
   "--out-dir",
   pkg,
 ]);
 
-for (const name of ["arena_wasm.js", "arena_wasm_bg.wasm"]) {
+for (const name of ["rl_wasm.js", "rl_wasm_bg.wasm"]) {
   await cp(join(pkg, name), join(out, name));
 }
 
@@ -121,6 +117,7 @@ await mkdir(join(out, "roms"), { recursive: true });
 
 const data = await readFile(join(ale, "ale.data"));
 const manifest = JSON.parse(await readFile(join(out, "games.json"), "utf8"));
+const extractedRoms = new Set();
 
 for (const game of manifest.games) {
   const name = game.rom_url.split("/").at(-1);
@@ -129,7 +126,11 @@ for (const game of manifest.games) {
   const entry = js.match(new RegExp(`filename:"/roms/${escaped}",start:(\\d+),end:(\\d+)`));
 
   if (entry) {
-    await writeFile(join(out, "roms", name), data.subarray(Number(entry[1]), Number(entry[2])));
+    const path = join(out, "roms", name);
+    const rom = data.subarray(Number(entry[1]), Number(entry[2]));
+    if (rom.length === 0) throw new Error(`Empty ROM asset: ${name}`);
+    await writeFile(path, rom);
+    extractedRoms.add(path);
   }
 }
 
@@ -187,6 +188,13 @@ for (const mod of mods) {
   await copyAssets(join(mod, "models"), join(out, "models"), true);
 
   await copyAssets(join(mod, "roms"), join(out, "roms"));
+}
+
+for (const game of manifest.games) {
+  const path = join(out, game.rom_url);
+  if ((!extractedRoms.has(path) && !copied.has(path)) || (await readFile(path)).length === 0) {
+    throw new Error(`Missing ROM for ${game.key}: ${game.rom_url}`);
+  }
 }
 
 await cp(join(engine, "multiplayer/vendor/multi-ale"), join(out, "vendor/multi-ale"), {

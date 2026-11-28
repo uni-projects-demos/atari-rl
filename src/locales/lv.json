@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Ielādē reģistrētās spēles…",
   "app.catalogRequestFailed": "Kataloga pieprasījums neizdevās ({status})",
   "header.actions": "Vietnes darbības",
@@ -13,8 +13,8 @@
   "mode.left": "Pa kreisi",
   "mode.right": "Pa labi",
   "mode.model": "Modelis",
-  "mode.user": "Lietotāju",
-  "mode.game": "Spēli",
+  "mode.user": "Lietotājs",
+  "mode.game": "Spēle",
   "library.availableGames": "Pieejamās spēles",
   "library.unavailable": "Nav pieejams",
   "library.play": "Spēlēt",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modelis I",
   "arena.modelII": "Modelis II",
   "arena.loaded": "Ielādēts",
-  "seo.tab.home": "Atari Arena | Novērtē modeļus un spēlē",
+  "seo.tab.home": "Atari RL | Novērtē modeļus un spēlē",
   "seo.tab.game": "Spēlē {game} | {app}"
 }

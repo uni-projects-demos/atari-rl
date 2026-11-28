@@ -1,5 +1,5 @@
 use crate::{
-    ArenaError, ControlMapping, Direction, EmulatorKind, FrameMetadata, FramePacket, FrameStack,
+    ControlMapping, Direction, EmulatorKind, ErrorRL, FrameMetadata, FramePacket, FrameStack,
     GameSpec, InputSpec, Manifest, ModeSpec, ModelSpec, Observation, PlayerSelection, PlayerSlot,
     PolicySpec, Profile, Result, Side, StartRequest, StartedMetadata, StartedPlayer,
     resolve_players, tracking_action,
@@ -154,13 +154,13 @@ impl RepeatedFrames {
                 .iter()
                 .any(|reward: &f64| !reward.is_finite())
         {
-            return Err(ArenaError::Emulator("Invalid reward vector".into()));
+            return Err(ErrorRL::Emulator("Invalid reward vector".into()));
         }
         if let Some(prev) = &self.latest
             && (prev.observation.width != transition.observation.width
                 || prev.observation.height != transition.observation.height)
         {
-            return Err(ArenaError::Emulator(
+            return Err(ErrorRL::Emulator(
                 "Frame dimensions changed during action repeat".into(),
             ));
         }
@@ -175,7 +175,7 @@ impl RepeatedFrames {
     fn finish(self) -> Result<Transition> {
         let mut transition: Transition = self
             .latest
-            .ok_or_else(|| ArenaError::Configuration("Zero frame skip".into()))?;
+            .ok_or_else(|| ErrorRL::Configuration("Zero frame skip".into()))?;
         transition.rewards = self.rewards;
         if let Some(prev) = self.prev {
             for (val, prior) in transition.observation.rgb.iter_mut().zip(prev.rgb) {
@@ -328,7 +328,7 @@ impl<H: Host> Engine<H> {
         let frame: &Observation = self
             .observation
             .as_ref()
-            .ok_or_else(|| ArenaError::Request("Session has not started".into()))?;
+            .ok_or_else(|| ErrorRL::Request("Session has not started".into()))?;
         let human_action: u32 = self
             .game
             .controls
@@ -402,7 +402,7 @@ impl<H: Host> Engine<H> {
         let frame: &Observation = self
             .observation
             .as_ref()
-            .ok_or_else(|| ArenaError::Emulator("No frame".into()))?;
+            .ok_or_else(|| ErrorRL::Emulator("No frame".into()))?;
         Ok(FramePacket {
             metadata: FrameMetadata {
                 message_type: "frame",

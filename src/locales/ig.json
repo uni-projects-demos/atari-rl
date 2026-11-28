@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Na-ebunye egwuregwu edebanyere aha…",
   "app.catalogRequestFailed": "Arịrịọ katalọgụ dara ({status})",
   "header.actions": "Omume saịtị",
@@ -29,10 +29,10 @@
   "arena.reset": "Tọgharia",
   "arena.controls": "Njikwa",
   "arena.move": "Gaa",
-  "arena.fireServe": "Gbaa / serve",
+  "arena.fireServe": "Gbaa / buru ụzọ kụọ bọl",
   "arena.steps": "Nzọụkwụ",
   "arena.action": "Omume",
-  "status.noModel": "Enweghị model",
+  "status.noModel": "Ọ dịghị ihe nlereanya",
   "status.serverUnavailable": "Sava adịghị",
   "status.loading": "Na-ebunye…",
   "status.idle": "Na-adịghị arụ ọrụ",
@@ -40,11 +40,11 @@
   "status.resetting": "Na-emegharị…",
   "status.stopped": "Akwụsịla",
   "status.error": "Njehie",
-  "error.backendStart": "Backend enweghị ike ịmalite egwuregwu a.",
-  "error.modelLoad": "Ibunye model dara",
+  "error.backendStart": "Enweghị ike ịmalite egwuregwu a.",
+  "error.modelLoad": "Ibunye ihe nlereanya kụrụ afọ n’ala",
   "error.upload": "Bulite dara",
   "error.game": "Njehie egwuregwu",
-  "error.noTrainedModel": "Enweghị model a zụrụ dịnụ.",
+  "error.noTrainedModel": "Ọ dịghị ihe nlereanya a zụrụ dịnụ.",
   "score.model": "NLEREANYA",
   "score.you": "GỊ",
   "score.game": "EGWUREGWU",
@@ -59,6 +59,6 @@
   "arena.modelI": "Nlereanya I",
   "arena.modelII": "Nlereanya II",
   "arena.loaded": "Ebulitela",
-  "seo.tab.home": "Atari Arena | Egwuregwu dịnụ",
-  "seo.tab.game": "{game} | Gwuo | {app}"
+  "seo.tab.home": "Atari RL | Nyochaa ihe nlereanya ma kpọọ egwuregwu",
+  "seo.tab.game": "Gwuo {game} | {app}"
 }

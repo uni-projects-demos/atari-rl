@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "등록된 게임을 불러오는 중…",
   "app.catalogRequestFailed": "카탈로그 요청 실패 ({status})",
   "header.actions": "사이트 작업",
@@ -59,6 +59,6 @@
   "arena.modelI": "모델 I",
   "arena.modelII": "모델 II",
   "arena.loaded": "로드됨",
-  "seo.tab.home": "Atari Arena | 모델 평가 및 플레이",
+  "seo.tab.home": "Atari RL | 모델 평가 및 플레이",
   "seo.tab.game": "{game} 플레이 | {app}"
 }

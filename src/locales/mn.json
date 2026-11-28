@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Бүртгэлтэй тоглоомуудыг ачаалж байна…",
   "app.catalogRequestFailed": "Каталогийн хүсэлт амжилтгүй ({status})",
   "header.actions": "Сайтын үйлдлүүд",
@@ -40,7 +40,7 @@
   "status.resetting": "Дахин тохируулж байна…",
   "status.stopped": "Зогссон",
   "status.error": "Алдаа",
-  "error.backendStart": "Backend энэ тоглолтыг эхлүүлж чадсангүй.",
+  "error.backendStart": "Энэ тоглолтыг эхлүүлж чадсангүй.",
   "error.modelLoad": "Загвар ачаалах амжилтгүй",
   "error.upload": "Байршуулах амжилтгүй",
   "error.game": "Тоглоомын алдаа",
@@ -59,6 +59,6 @@
   "arena.modelI": "Загвар I",
   "arena.modelII": "Загвар II",
   "arena.loaded": "Ачаалсан",
-  "seo.tab.home": "Atari Arena | Загваруудыг үнэлж, тогло",
+  "seo.tab.home": "Atari RL | Загваруудыг үнэлж, тогло",
   "seo.tab.game": "{game} тогло | {app}"
 }

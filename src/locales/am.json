@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "የተመዘገቡ ጨዋታዎች እየተጫኑ ነው…",
   "app.catalogRequestFailed": "የካታሎግ ጥያቄ አልተሳካም ({status})",
   "header.actions": "የጣቢያ ተግባራት",
@@ -40,7 +40,7 @@
   "status.resetting": "እንደገና እየተዋቀረ ነው…",
   "status.stopped": "ቆሟል",
   "status.error": "ስህተት",
-  "error.backendStart": "Backend ይህን ጨዋታ መጀመር አልቻለም።",
+  "error.backendStart": "ይህን ጨዋታ መጀመር አልተቻለም።",
   "error.modelLoad": "ሞዴል መጫን አልተሳካም",
   "error.upload": "መስቀል አልተሳካም",
   "error.game": "የጨዋታ ስህተት",
@@ -59,6 +59,6 @@
   "arena.modelI": "ሞዴል I",
   "arena.modelII": "ሞዴል II",
   "arena.loaded": "ተጭኗል",
-  "seo.tab.home": "Atari Arena | ያሉ ጨዋታዎች",
-  "seo.tab.game": "{game} | ተጫወት | {app}"
+  "seo.tab.home": "Atari RL | ሞዴሎችን ይገምግሙ እና ይጫወቱ",
+  "seo.tab.game": "{game}ን ይጫወቱ | {app}"
 }

@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "ලියාපදිංචි ක්‍රීඩා පූරණය වෙමින්…",
   "app.catalogRequestFailed": "නාමාවලි ඉල්ලීම අසාර්ථකයි ({status})",
   "header.actions": "අඩවි ක්‍රියා",
@@ -40,7 +40,7 @@
   "status.resetting": "නැවත සකසමින්…",
   "status.stopped": "නවතා ඇත",
   "status.error": "දෝෂය",
-  "error.backendStart": "Backend එකට මෙම තරගය ආරම්භ කළ නොහැකි විය.",
+  "error.backendStart": "මෙම තරගය ආරම්භ කිරීමට නොහැකි විය.",
   "error.modelLoad": "ආකෘතිය පූරණය අසාර්ථකයි",
   "error.upload": "උඩුගත කිරීම අසාර්ථකයි",
   "error.game": "ක්‍රීඩා දෝෂය",
@@ -59,6 +59,6 @@
   "arena.modelI": "ආකෘතිය I",
   "arena.modelII": "ආකෘතිය II",
   "arena.loaded": "පූරණය විය",
-  "seo.tab.home": "Atari Arena | ආකෘති ඇගයීම සහ ක්‍රීඩා කිරීම",
+  "seo.tab.home": "Atari RL | ආකෘති ඇගයීම සහ ක්‍රීඩා කිරීම",
   "seo.tab.game": "{game} ක්‍රීඩා කරන්න | {app}"
 }

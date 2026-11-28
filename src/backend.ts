@@ -1,20 +1,20 @@
-import type { BrowserRuntime, GameSocket } from "@atari-arena/browser";
-import fbCatalog from "./data/fb-games.json";
+import type { BrowserRuntime, GameSocket } from "@atari-rl/browser";
+import { fallbackCatalog } from "./data/fallback";
 import { alphabeticalCatalog } from "./lib/catalog";
 import type { ResCatalog } from "./types";
 
-export type { GameSocket } from "@atari-arena/browser";
+export type { GameSocket } from "@atari-rl/browser";
 
 const isBrowser: boolean = import.meta.env.VITE_RUNTIME === "browser";
 export const modelFileAccept: string = isBrowser ? ".onnx" : ".pt,.pth,.zip";
 let browserRuntime: Promise<BrowserRuntime> | null = null;
 let loadedRuntime: BrowserRuntime | null = null;
 function localRuntime(): Promise<BrowserRuntime> {
-  browserRuntime ??= import("@atari-arena/browser").then(({ BrowserRuntime }) => {
+  browserRuntime ??= import("@atari-rl/browser").then(({ BrowserRuntime }) => {
     const base = new URL(`${import.meta.env.BASE_URL}runtime/`, location.origin);
     const runtime = new BrowserRuntime({
       manifestUrl: new URL("games.json", base).href,
-      wasmUrl: new URL("arena_wasm.js", base).href,
+      wasmUrl: new URL("rl_wasm.js", base).href,
       ortUrl: new URL("ort/", base).href,
       executionProvider: import.meta.env.VITE_BROWSER_DEVICE === "webgpu" ? "webgpu" : "wasm",
     });
@@ -29,7 +29,7 @@ interface Catalog {
   isBackEndAvailable: boolean;
 }
 
-const fallback: ResCatalog = alphabeticalCatalog(fbCatalog as ResCatalog);
+const fallback: ResCatalog = alphabeticalCatalog(fallbackCatalog);
 
 const norm: (url?: string) => string = (url: string = ""): string => url.trim().replace(/\/+$/, "");
 const url: (base: string, path: string) => string = (base: string, path: string): string =>

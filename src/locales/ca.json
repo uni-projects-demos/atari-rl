@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "S’estan carregant els jocs registrats…",
   "app.catalogRequestFailed": "Ha fallat la sol·licitud del catàleg ({status})",
   "header.actions": "Accions del lloc",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Carregat",
-  "seo.tab.home": "Atari Arena | Avalua models i juga",
+  "seo.tab.home": "Atari RL | Avalua models i juga",
   "seo.tab.game": "Juga a {game} | {app}"
 }

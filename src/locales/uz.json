@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Ro‘yxatdan o‘tgan o‘yinlar yuklanmoqda…",
   "app.catalogRequestFailed": "Katalog so‘rovi bajarilmadi ({status})",
   "header.actions": "Sayt amallari",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Yuklandi",
-  "seo.tab.home": "Atari Arena | Modellarni baholang va o‘ynang",
+  "seo.tab.home": "Atari RL | Modellarni baholang va o‘ynang",
   "seo.tab.game": "{game} oʻynang | {app}"
 }

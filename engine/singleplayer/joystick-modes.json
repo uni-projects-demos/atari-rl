@@ -1,0 +1,54 @@
+[
+  {
+    "key": "game",
+    "left_label": "GAME",
+    "right_label": "MODEL",
+    "players": [
+      {
+        "side": "right",
+        "key": "first_0",
+        "player_type": "model",
+        "mirror": false,
+        "agent_index": 0
+      }
+    ],
+    "user_controls": null,
+    "emulator": "ale",
+    "scoring": {
+      "type": "signed",
+      "positive": "right",
+      "negative": "left"
+    },
+    "reset_actions": [1, 2],
+    "random_noops": true,
+    "episodic_life": true
+  },
+  {
+    "key": "user-game",
+    "left_label": "GAME",
+    "right_label": "YOU",
+    "user_controls": {
+      "move": "\u2191/\u2193/\u2190/\u2192 or W/A/S/D",
+      "fire": "SPACE (shoot)",
+      "layout": "joystick"
+    },
+    "players": [
+      {
+        "side": "right",
+        "key": "first_0",
+        "player_type": "human",
+        "mirror": false,
+        "agent_index": 0
+      }
+    ],
+    "emulator": "ale",
+    "scoring": {
+      "type": "signed",
+      "positive": "right",
+      "negative": "left"
+    },
+    "reset_actions": [1, 2],
+    "random_noops": true,
+    "episodic_life": true
+  }
+]

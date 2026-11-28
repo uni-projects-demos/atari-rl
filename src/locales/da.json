@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Indlæser registrerede spil…",
   "app.catalogRequestFailed": "Kataloganmodning mislykkedes ({status})",
   "header.actions": "Webstedshandlinger",
@@ -24,7 +24,7 @@
   "arena.uploadAndUseModel": "Upload",
   "arena.uploading": "Uploader…",
   "arena.gameSpeed": "Spilhastighed · {fps} FPS",
-  "arena.start": "Spil",
+  "arena.start": "Start",
   "arena.stop": "Stop",
   "arena.reset": "Nulstil",
   "arena.controls": "Kontroller",
@@ -46,7 +46,7 @@
   "error.game": "Spilfejl",
   "error.noTrainedModel": "Der er ingen trænet model tilgængelig.",
   "score.model": "MODEL",
-  "score.you": "DIG",
+  "score.you": "DU",
   "score.game": "SPIL",
   "score.left": "VENSTRE",
   "score.right": "HØJRE",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Indlæst",
-  "seo.tab.home": "Atari Arena | Evaluer modeller og spil",
+  "seo.tab.home": "Atari RL | Evaluer modeller og spil",
   "seo.tab.game": "Spil {game} | {app}"
 }

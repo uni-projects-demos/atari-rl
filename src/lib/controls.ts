@@ -44,7 +44,6 @@ export function controlDirection(
   const right = actions.has("right") && !actions.has("left");
   const fire = actions.has("fire");
   if (layout !== "joystick") {
-    // Preserve the existing Python/Pong/Breakout input priorities.
     if (fire) return up ? "up_fire" : down ? "down_fire" : "fire";
     return up ? "up" : down ? "down" : left ? "left" : right ? "right" : "none";
   }

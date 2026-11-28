@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Qeydiyyatdan keçmiş oyunlar yüklənir…",
   "app.catalogRequestFailed": "Kataloq sorğusu uğursuz oldu ({status})",
   "header.actions": "Sayt əməliyyatları",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Yükləndi",
-  "seo.tab.home": "Atari Arena | Modelləri qiymətləndir və oyna",
+  "seo.tab.home": "Atari RL | Modelləri qiymətləndir və oyna",
   "seo.tab.game": "{game} oyna | {app}"
 }

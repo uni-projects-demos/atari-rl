@@ -1,0 +1,49 @@
+{
+  "key": "river_raid",
+  "label": "Atari River Raid",
+  "description": "Classic Atari River Raid.",
+  "rom_url": "roms/riverraid.bin",
+  "default_profile": "riverraid-noframeskip-v4",
+  "profiles": [
+    {
+      "key": "riverraid-noframeskip-v4",
+      "label": "RiverraidNoFrameskip-v4",
+      "frame_skip": 4,
+      "repeat_action_prob": 0.0
+    },
+    {
+      "key": "ale-riverraid-v5",
+      "label": "ALE/Riverraid-v5",
+      "frame_skip": 4,
+      "repeat_action_prob": 0.25
+    }
+  ],
+  "modes": "singleplayer_joystick",
+  "models": [
+    {
+      "id": "best",
+      "name": "River Raid APPO",
+      "policy": {
+        "type": "onnx",
+        "url": "https://huggingface.co/edbeeching/atari_2B_atari_riverraid_1111/resolve/79ae16b448bddbd2c41a3a5a2f47c576d6a888d4/checkpoint_p0/best_000974912_1996619776_reward_77.740.pth",
+        "input_name": "observation",
+        "output_name": "action",
+        "output": "action",
+        "format": "sample_factory",
+        "sha256": "7b0903ca673bc147f799895ac488203929baee9efa75a8d4dc73970763cbeaa0"
+      },
+      "n_actions": 18,
+      "profile": "riverraid-noframeskip-v4",
+      "input": {
+        "width": 84,
+        "height": 84,
+        "history": 4,
+        "scale": 1,
+        "padding": "repeat",
+        "grayscale_order": "after_resize"
+      },
+      "default_model_ii": true,
+      "default": true
+    }
+  ]
+}

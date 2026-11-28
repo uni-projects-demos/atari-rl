@@ -24,30 +24,15 @@ interface i18n {
 
 const STORAGE_KEY: string = "ui-locale";
 const FALLBACK_LOCALE: string = "en";
-const RTL_LOCALES: Set<string> = new Set([
-  "ar",
-  "arc",
-  "hbo",
-  "syc",
-  "ckb",
-  "dv",
-  "fa",
-  "he",
-  "ks",
-  "ps",
-  "sam",
-  "sd",
-  "ug",
-  "ur",
-  "yi",
-]);
+const RTL_LOCALES: Set<string> = new Set(["ar", "fa", "he", "ps", "sd", "ur", "yi"]);
 const LOCALE_ALIASES: Record<string, string> = {
-  ay: "ayr",
+  fil: "tl",
   in: "id",
   iw: "he",
+  ji: "yi",
   nb: "no",
   nn: "no",
-  tl: "fil",
+  nso: "ns",
 };
 
 const storage = {
@@ -89,7 +74,11 @@ function resolveLocale(locale?: string | null): string | null {
   if (!locale) return null;
   const key: string = norm(locale);
   const base: string = key.split("-")[0];
-  return localeLookup.get(key) ?? localeLookup.get(base) ?? LOCALE_ALIASES[base] ?? null;
+  return localeLookup.get(key) ?? localeLookup.get(LOCALE_ALIASES[base] ?? base) ?? null;
+}
+
+export function languageTag(locale: string): string {
+  return locale === "ns" ? "nso" : locale;
 }
 
 export function initialLocale(): string {
@@ -133,7 +122,7 @@ export function I18nProvider({ children }: { children: ReactNode }): JSX.Element
   }, []);
 
   useEffect((): void => {
-    document.documentElement.lang = locale;
+    document.documentElement.lang = languageTag(locale);
     document.documentElement.dir = RTL_LOCALES.has(locale) ? "rtl" : "ltr";
     storage.set(STORAGE_KEY, locale);
   }, [locale]);

@@ -1,5 +1,5 @@
 {
-  "name": "@atari-arena/browser",
+  "name": "@atari-rl/browser",
   "version": "1.0.0",
   "private": true,
   "type": "module",

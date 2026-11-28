@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Ngamuat kaulinan anu kadaptar…",
   "app.catalogRequestFailed": "Pamundut katalog gagal ({status})",
   "header.actions": "Aksi situs",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modél I",
   "arena.modelII": "Modél II",
   "arena.loaded": "Geus dimuat",
-  "seo.tab.home": "Atari Arena | Kaulinan anu Sadia",
-  "seo.tab.game": "{game} | Maén | {app}"
+  "seo.tab.home": "Atari RL | Peunteun modél jeung ulin",
+  "seo.tab.game": "Maén {game} | {app}"
 }

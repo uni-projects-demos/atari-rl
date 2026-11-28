@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Kayıtlı oyunlar yükleniyor…",
   "app.catalogRequestFailed": "Katalog isteği başarısız oldu ({status})",
   "header.actions": "Site işlemleri",
@@ -12,7 +12,7 @@
   "mode.vs": "vs",
   "mode.left": "Sol",
   "mode.right": "Sağ",
-  "mode.model": "Modeli",
+  "mode.model": "Model",
   "mode.user": "Kullanıcı",
   "mode.game": "Oyun",
   "library.availableGames": "Kullanılabilir Oyunlar",
@@ -45,7 +45,7 @@
   "error.upload": "Karşıya yükleme başarısız",
   "error.game": "Oyun hatası",
   "error.noTrainedModel": "Kullanılabilir eğitilmiş model yok.",
-  "score.model": "MODELI",
+  "score.model": "MODEL",
   "score.you": "SİZ",
   "score.game": "OYUN",
   "score.left": "SOL",
@@ -56,9 +56,9 @@
   "games.icehockey.label": "Atari Ice Hockey",
   "games.tennis.label": "Atari Tennis",
   "games.space_invaders.label": "Atari Space Invaders",
-  "arena.modelI": "Modeli I",
-  "arena.modelII": "Modeli II",
+  "arena.modelI": "Model I",
+  "arena.modelII": "Model II",
   "arena.loaded": "Yüklendi",
-  "seo.tab.home": "Atari Arena | Modelleri değerlendir ve oyna",
+  "seo.tab.home": "Atari RL | Modelleri değerlendir ve oyna",
   "seo.tab.game": "{game} oyna | {app}"
 }

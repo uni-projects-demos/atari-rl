@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "E uta ana i ngā kēmu kua rēhitatia…",
   "app.catalogRequestFailed": "I rahua te tono putumōhio ({status})",
   "header.actions": "Ngā hohenga pae",
@@ -59,6 +59,6 @@
   "arena.modelI": "Tauira I",
   "arena.modelII": "Tauira II",
   "arena.loaded": "Kua utaina",
-  "seo.tab.home": "Atari Arena | Ngā kēmu e wātea ana",
-  "seo.tab.game": "{game} | Tākaro | {app}"
+  "seo.tab.home": "Atari RL | Arotakengia ngā tauira, ka tākaro ai",
+  "seo.tab.game": "Tākaro i te {game} | {app}"
 }

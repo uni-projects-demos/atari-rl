@@ -1,5 +1,6 @@
 import { type JSX, useLayoutEffect, useRef } from "react";
 import { useI18n } from "@/i18n";
+import { gameLabelKey } from "@/lib/catalog";
 import { modeSides } from "@/lib/modes";
 import type { GameInfo, MatchMode, MatchModeKey, MatchSide, PlayerSlot } from "@/types";
 import { Badge } from "./ui/badge";
@@ -42,9 +43,7 @@ function FittedGameTitle({ text }: { text: string }): JSX.Element {
     const title: HTMLElement | null = wrapper?.querySelector(".game-card-title") ?? null;
     if (!wrapper || !title || !text) return;
 
-    let isMounted = true;
     const fit: () => void = (): void => {
-      if (!isMounted) return;
       title.style.fontSize = "";
       const maxSize: number = Number.parseFloat(getComputedStyle(title).fontSize);
       if (
@@ -69,9 +68,7 @@ function FittedGameTitle({ text }: { text: string }): JSX.Element {
     const observer = new ResizeObserver(fit);
     observer.observe(wrapper);
     fit();
-    void document.fonts?.ready.then(fit);
     return (): void => {
-      isMounted = false;
       observer.disconnect();
     };
   }, [text]);
@@ -110,7 +107,7 @@ export default function GameLib({ games, modeKey, onPlay }: GameLibProps): JSX.E
               : mode.left_label.toLowerCase().includes("model") ||
                 mode.right_label.toLowerCase().includes("model");
             const playable: boolean = mode.available && (!needsModel || game.models.length > 0);
-            const label: string = t(`games.${game.key}.label`, undefined, game.label);
+            const label: string = t(`games.${gameLabelKey(game.key)}.label`, undefined, game.label);
             const supportedBadges: Set<string | null> = new Set(
               game.modes.filter((entry: MatchMode): boolean => entry.available).map(matchBadge),
             );

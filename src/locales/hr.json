@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Učitavanje registriranih igara…",
   "app.catalogRequestFailed": "Zahtjev kataloga nije uspio ({status})",
   "header.actions": "Radnje web-mjesta",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Učitano",
-  "seo.tab.home": "Atari Arena | Procijeni modele i igraj",
+  "seo.tab.home": "Atari RL | Procijeni modele i igraj",
   "seo.tab.game": "Igraj {game} | {app}"
 }

@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "رجسٹرڈ گیمز لوڈ ہو رہی ہیں…",
   "app.catalogRequestFailed": "کیٹلاگ کی درخواست ناکام ({status})",
   "header.actions": "سائٹ کی کارروائیاں",
@@ -59,6 +59,6 @@
   "arena.modelI": "ماڈل I",
   "arena.modelII": "ماڈل II",
   "arena.loaded": "لوڈ ہو گیا",
-  "seo.tab.home": "Atari Arena | ماڈلز کا جائزہ لیں اور کھیلیں",
+  "seo.tab.home": "Atari RL | ماڈلز کا جائزہ لیں اور کھیلیں",
   "seo.tab.game": "{game} کھیلیں | {app}"
 }

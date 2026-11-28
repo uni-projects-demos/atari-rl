@@ -1,11 +1,11 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Се вчитуваат регистрирани игри…",
   "app.catalogRequestFailed": "Барањето за каталог не успеа ({status})",
   "header.actions": "Дејства на страницата",
   "i18n.language": "Јазик",
   "i18n.close": "Затвори",
-  "i18n.searchLanguages": "Јазици за пребарување",
+  "i18n.searchLanguages": "Пребарај јазици",
   "i18n.noLanguagesFound": "Не се пронајдени јазици",
   "repository.open": "Отвори GitHub складиште",
   "mode.title": "Режим на игра",
@@ -59,6 +59,6 @@
   "arena.modelI": "Модел I",
   "arena.modelII": "Модел II",
   "arena.loaded": "Вчитано",
-  "seo.tab.home": "Atari Arena | Оценувај модели и играј",
+  "seo.tab.home": "Atari RL | Оценувај модели и играј",
   "seo.tab.game": "Играј {game} | {app}"
 }

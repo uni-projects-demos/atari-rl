@@ -1,4 +1,4 @@
-use crate::{ArenaError, CheckpointFormat, PolicyView, Result, Scoring};
+use crate::{CheckpointFormat, ErrorRL, PolicyView, Result, Scoring};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use ts_rs::TS;
@@ -164,7 +164,7 @@ impl FrameRect {
                 .checked_add(self.height)
                 .is_some_and(|bottom: u32| bottom <= height)
         {
-            return Err(ArenaError::Configuration(
+            return Err(ErrorRL::Configuration(
                 "Display region must fit inside the frame".into(),
             ));
         }

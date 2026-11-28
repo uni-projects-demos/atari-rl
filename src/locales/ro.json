@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Se încarcă jocurile înregistrate…",
   "app.catalogRequestFailed": "Solicitarea catalogului a eșuat ({status})",
   "header.actions": "Acțiuni site",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Încărcat",
-  "seo.tab.home": "Atari Arena | Evaluează modele și joacă",
+  "seo.tab.home": "Atari RL | Evaluează modele și joacă",
   "seo.tab.game": "Joacă {game} | {app}"
 }

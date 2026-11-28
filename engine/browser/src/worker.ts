@@ -7,7 +7,7 @@ import {
   type WorkerRequest,
   type WorkerResponse,
 } from "./protocol";
-import type * as Wasm from "./wasm/arena_wasm";
+import type * as Wasm from "./wasm/rl_wasm";
 
 interface WorkerScope {
   onmessage: ((evt: MessageEvent<WorkerRequest>) => void) | null;
@@ -80,7 +80,7 @@ async function initialize(cfg: RuntimeOptions): Promise<void> {
 
   wasm = ns as typeof Wasm;
   await wasm.default({
-    module_or_path: new URL("arena_wasm_bg.wasm", cfg.wasmUrl),
+    module_or_path: new URL("rl_wasm_bg.wasm", cfg.wasmUrl),
   });
 
   const res = await fetch(cfg.manifestUrl);

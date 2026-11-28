@@ -1,6 +1,6 @@
 use crate::frame::{ATARI_HEIGHT, ATARI_WIDTH, RAM_BYTES, RGB_CHANNELS};
 use crate::view::remap_color;
-use crate::{ArenaError, ColorSwap, Observation, ObservationView, Result};
+use crate::{ColorSwap, ErrorRL, Observation, ObservationView, Result};
 #[derive(Default)]
 pub(crate) struct IceHockey {
     moved: Vec<(usize, [u8; 3])>,
@@ -11,7 +11,7 @@ impl ObservationView for IceHockey {
             || frame.height != ATARI_HEIGHT
             || frame.ram.len() != RAM_BYTES
         {
-            return Err(ArenaError::Emulator(
+            return Err(ErrorRL::Emulator(
                 "Hockey player views require 160×210 RGB and 128 RAM bytes".into(),
             ));
         }
@@ -70,7 +70,6 @@ fn hockey_opponent(
                 continue;
             };
             restore_background(rgb, x, y);
-            // Reflect the skates' anchor, then retain the upright sprite offsets.
             let target_y: i32 = y + RINK_Y_SUM - 2 * SKATER_HEIGHT - 2 * skater.top;
             if (0..ATARI_HEIGHT as i32).contains(&target_y) {
                 let val: [u8; 3] = remap_color(&color, x as u32, y as u32, swaps).unwrap_or(color);

@@ -39,6 +39,8 @@
 :is(.backend-shell[data-game="icehockey"], .backend-shell[data-game="ice_hockey"])
   .backend-header
   h1,
+.backend-shell[data-game="river_raid"] .backend-header h1,
+.backend-shell[data-game="seaquest"] .backend-header h1,
 .backend-shell[data-game="breakout"] .backend-header h1 {
   color: #272019;
   text-shadow: none;
@@ -47,25 +49,6 @@
 .backend-shell[data-game="space_invaders"] .backend-header h1 {
   color: #fff2d6;
   text-shadow: none;
-}
-
-.backend-shell[data-game="pong"] {
-  --game-cover-border: #e0d49c;
-}
-.backend-shell[data-game="boxing"] {
-  --game-cover-border: #d6ba82;
-}
-.backend-shell[data-game="tennis"] {
-  --game-cover-border: #dfca83;
-}
-:is(.backend-shell[data-game="icehockey"], .backend-shell[data-game="ice_hockey"]) {
-  --game-cover-border: #dde1d8;
-}
-.backend-shell[data-game="breakout"] {
-  --game-cover-border: #f0eee6;
-}
-.backend-shell[data-game="space_invaders"] {
-  --game-cover-border: #e9dfa6;
 }
 
 .backend-shell[data-view="game"] {
@@ -183,6 +166,12 @@
 .backend-shell[data-game="breakout"] .arena-page--user-game {
   --player-blue: #f0a080;
 }
+.backend-shell[data-game="river_raid"] .arena-page--model-game,
+.backend-shell[data-game="river_raid"] .arena-page--user-game,
+.backend-shell[data-game="seaquest"] .arena-page--model-game,
+.backend-shell[data-game="seaquest"] .arena-page--user-game {
+  --player-blue: #e8e84a;
+}
 .backend-shell[data-game="space_invaders"] .arena-page--model-game,
 .backend-shell[data-game="space_invaders"] .arena-page--user-game {
   --player-blue: #80b844;
@@ -198,8 +187,6 @@
   --player-green: #bf8754;
   --player-blue: #8cba54;
 }
-
-/* Specific component overrides follow the shared element styles. */
 .language-heading h2 {
   margin-bottom: 0;
 }

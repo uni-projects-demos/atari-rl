@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "رجسٽر ٿيل گيمز لوڊ ٿي رهيون آهن…",
   "app.catalogRequestFailed": "ڪيٽلاگ درخواست ناڪام ({status})",
   "header.actions": "سائيٽ ڪارروايون",
@@ -40,7 +40,7 @@
   "status.resetting": "ري سيٽ ٿي رهيو آهي…",
   "status.stopped": "روڪيل",
   "status.error": "غلطي",
-  "error.backendStart": "Backend هي ميچ شروع نه ڪري سگهيو.",
+  "error.backendStart": "هيءَ ميچ شروع نه ٿي سگهي.",
   "error.modelLoad": "ماڊل لوڊ ناڪام",
   "error.upload": "اپلوڊ ناڪام",
   "error.game": "گيم غلطي",
@@ -59,6 +59,6 @@
   "arena.modelI": "ماڊل I",
   "arena.modelII": "ماڊل II",
   "arena.loaded": "لوڊ ٿيو",
-  "seo.tab.home": "Atari Arena | موجود گيمز",
-  "seo.tab.game": "{game} | کيڏو | {app}"
+  "seo.tab.home": "Atari RL | ماڊلن جو جائزو وٺو ۽ کيڏو",
+  "seo.tab.game": "{game} کيڏو | {app}"
 }

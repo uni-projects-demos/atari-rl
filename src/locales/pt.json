@@ -1,11 +1,11 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "A carregar jogos registados…",
   "app.catalogRequestFailed": "Pedido do catálogo falhou ({status})",
   "header.actions": "Ações do site",
   "i18n.language": "Idioma",
   "i18n.close": "Fechar",
-  "i18n.searchLanguages": "Idiomas de pesquisa",
+  "i18n.searchLanguages": "Pesquisar idiomas",
   "i18n.noLanguagesFound": "Nenhum idioma encontrado",
   "repository.open": "Abrir repositório do GitHub",
   "mode.title": "Modo de jogo",
@@ -26,7 +26,7 @@
   "arena.gameSpeed": "Velocidade do jogo · {fps} FPS",
   "arena.start": "Iniciar",
   "arena.stop": "Parar",
-  "arena.reset": "Redefinir",
+  "arena.reset": "Repor",
   "arena.controls": "Controlos",
   "arena.move": "Mover",
   "arena.fireServe": "Disparar / servir",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modelo I",
   "arena.modelII": "Modelo II",
   "arena.loaded": "Carregado",
-  "seo.tab.home": "Atari Arena | Avalie modelos e jogue",
+  "seo.tab.home": "Atari RL | Avalie modelos e jogue",
   "seo.tab.game": "Jogue {game} | {app}"
 }

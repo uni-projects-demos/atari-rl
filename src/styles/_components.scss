@@ -16,6 +16,16 @@
     opacity 0.15s ease;
 }
 
+.ui-input {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--background);
+  color: var(--foreground);
+}
+
 .ui-button:focus-visible,
 .ui-input:focus-visible {
   outline: 2px solid var(--focus);
@@ -49,16 +59,6 @@
 
 .ui-button.wide {
   width: 100%;
-}
-
-.ui-input {
-  width: 100%;
-  min-height: 40px;
-  padding: 8px 10px;
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  background: var(--background);
-  color: var(--foreground);
 }
 
 .ui-card-root {
@@ -184,10 +184,6 @@
   cursor: pointer;
 }
 
-.mode-select:hover:not(:disabled) {
-  border-color: var(--hover-border);
-}
-
 .mode-select:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
@@ -196,6 +192,10 @@
 .mode-select:disabled {
   cursor: not-allowed;
   opacity: 0.55;
+}
+
+.mode-select:hover:not(:disabled) {
+  border-color: var(--hover-border);
 }
 
 .mode-vs {

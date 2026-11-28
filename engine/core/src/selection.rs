@@ -1,4 +1,4 @@
-use crate::{ArenaError, GameSpec, ModeSpec, PlayerKind, PlayerSelection, PlayerSlot, Result};
+use crate::{ErrorRL, GameSpec, ModeSpec, PlayerKind, PlayerSelection, PlayerSlot, Result};
 use std::collections::BTreeMap;
 
 pub fn resolve_players(
@@ -11,7 +11,7 @@ pub fn resolve_players(
     if let Some(players) = requested {
         for player in players {
             if selections.insert(player.slot.as_str(), player).is_some() {
-                return Err(ArenaError::Request(format!(
+                return Err(ErrorRL::Request(format!(
                     "Duplicate player: {}",
                     player.slot
                 )));
@@ -23,7 +23,7 @@ pub fn resolve_players(
                 .iter()
                 .any(|slot: &PlayerSlot| !selections.contains_key(slot.key.as_str()))
         {
-            return Err(ArenaError::Request(
+            return Err(ErrorRL::Request(
                 "Players must exactly match the mode's slots".into(),
             ));
         }
@@ -35,7 +35,7 @@ pub fn resolve_players(
             if selection
                 .is_some_and(|player: &PlayerSelection| player.player_type != slot.player_type)
             {
-                return Err(ArenaError::Request(format!(
+                return Err(ErrorRL::Request(format!(
                     "Invalid player type: {}",
                     slot.key
                 )));

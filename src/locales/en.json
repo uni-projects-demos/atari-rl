@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Loading registered games…",
   "app.catalogRequestFailed": "Catalog request failed ({status})",
   "header.actions": "Site actions",
@@ -55,10 +55,12 @@
   "games.boxing.label": "Atari Boxing",
   "games.icehockey.label": "Atari Ice Hockey",
   "games.tennis.label": "Atari Tennis",
+  "games.riverraid.label": "Atari River Raid",
+  "games.seaquest.label": "Atari Seaquest",
   "games.space_invaders.label": "Atari Space Invaders",
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Loaded",
-  "seo.tab.home": "Atari Arena | Eval & play models",
+  "seo.tab.home": "Atari RL | Eval & Play",
   "seo.tab.game": "Play {game} | {app}"
 }

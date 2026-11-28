@@ -23,7 +23,7 @@ pub use types::*;
 pub use view::*;
 
 #[derive(Debug, thiserror::Error)]
-pub enum ArenaError {
+pub enum ErrorRL {
     #[error("Invalid configuration: {0}")]
     Configuration(String),
     #[error("Invalid request: {0}")]
@@ -35,4 +35,4 @@ pub enum ArenaError {
     #[error("Runtime failed: {0}")]
     Host(String),
 }
-pub type Result<T> = std::result::Result<T, ArenaError>;
+pub type Result<T> = std::result::Result<T, ErrorRL>;

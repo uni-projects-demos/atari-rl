@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Memuat game terdaftar…",
   "app.catalogRequestFailed": "Permintaan katalog gagal ({status})",
   "header.actions": "Tindakan situs",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Dimuat",
-  "seo.tab.home": "Atari Arena | Evaluasi model dan bermain",
+  "seo.tab.home": "Atari RL | Evaluasi model dan bermain",
   "seo.tab.game": "Mainkan {game} | {app}"
 }

@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Cluichí cláraithe á luchtú…",
   "app.catalogRequestFailed": "Theip ar iarratas na catalóige ({status})",
   "header.actions": "Gníomhartha an tsuímh",
@@ -13,7 +13,7 @@
   "mode.left": "Clé",
   "mode.right": "Deas",
   "mode.model": "Múnla",
-  "mode.user": "Úsáideora",
+  "mode.user": "Úsáideoir",
   "mode.game": "Cluiche",
   "library.availableGames": "Cluichí ar fáil",
   "library.unavailable": "Níl ar fáil",
@@ -59,6 +59,6 @@
   "arena.modelI": "Múnla I",
   "arena.modelII": "Múnla II",
   "arena.loaded": "Luchtaithe",
-  "seo.tab.home": "Atari Arena | Measúnaigh samhlacha agus imir",
+  "seo.tab.home": "Atari RL | Measúnaigh múnlaí agus imir",
   "seo.tab.game": "Imir {game} | {app}"
 }

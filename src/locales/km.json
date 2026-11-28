@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "កំពុងផ្ទុកហ្គេមដែលបានចុះឈ្មោះ…",
   "app.catalogRequestFailed": "សំណើកាតាឡុកបានបរាជ័យ ({status})",
   "header.actions": "សកម្មភាពគេហទំព័រ",
@@ -40,7 +40,7 @@
   "status.resetting": "កំពុងកំណត់ឡើងវិញ…",
   "status.stopped": "បានបញ្ឈប់",
   "status.error": "កំហុស",
-  "error.backendStart": "Backend មិនអាចចាប់ផ្ដើមការប្រកួតនេះបានទេ។",
+  "error.backendStart": "មិនអាចចាប់ផ្ដើមការប្រកួតនេះបានទេ។",
   "error.modelLoad": "ការផ្ទុកម៉ូដែលបរាជ័យ",
   "error.upload": "ការផ្ទុកឡើងបរាជ័យ",
   "error.game": "កំហុសហ្គេម",
@@ -59,6 +59,6 @@
   "arena.modelI": "ម៉ូដែល I",
   "arena.modelII": "ម៉ូដែល II",
   "arena.loaded": "បានផ្ទុក",
-  "seo.tab.home": "Atari Arena | វាយតម្លៃម៉ូដែល និងលេង",
+  "seo.tab.home": "Atari RL | វាយតម្លៃម៉ូដែល និងលេង",
   "seo.tab.game": "លេង {game} | {app}"
 }

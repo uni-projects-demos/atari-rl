@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Cargament dels jòcs enregistrats…",
   "app.catalogRequestFailed": "La demanda del catalòg a fracassat ({status})",
   "header.actions": "Accions del site",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modèl I",
   "arena.modelII": "Modèl II",
   "arena.loaded": "Cargat",
-  "seo.tab.home": "Atari Arena | Jòcs disponibles",
-  "seo.tab.game": "{game} | Jogar | {app}"
+  "seo.tab.home": "Atari RL | Avalorar los modèls e jogar",
+  "seo.tab.game": "Jogar a {game} | {app}"
 }

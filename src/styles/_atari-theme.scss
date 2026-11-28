@@ -181,6 +181,44 @@ h2,
   --page-glow: rgba(255, 159, 77, 0.22);
 }
 
+.backend-shell[data-game="river_raid"] {
+  --theme-bg-1: #101a10;
+  --theme-bg-2: #050b08;
+  --theme-bg-3: #324528;
+  --theme-scanline: rgba(148, 190, 100, 0.06);
+  --panel: rgba(16, 25, 15, 0.84);
+  --surface: rgba(10, 18, 12, 0.88);
+  --hover-border: #86b8e0;
+  --focus: #ffe45c;
+  --page-glow: rgba(148, 190, 100, 0.22);
+}
+
+.backend-shell[data-game="river_raid"],
+.game-card[data-game="river_raid"] {
+  --card-from: rgba(21, 32, 18, 0.92);
+  --card-to: rgba(7, 13, 9, 0.95);
+  --border: #94be64;
+}
+
+.backend-shell[data-game="seaquest"] {
+  --theme-bg-1: #081a20;
+  --theme-bg-2: #04090c;
+  --theme-bg-3: #12414b;
+  --theme-scanline: rgba(82, 199, 191, 0.06);
+  --panel: rgba(9, 24, 28, 0.84);
+  --surface: rgba(6, 18, 22, 0.88);
+  --hover-border: #e8d980;
+  --focus: #ffe45c;
+  --page-glow: rgba(82, 199, 191, 0.22);
+}
+
+.backend-shell[data-game="seaquest"],
+.game-card[data-game="seaquest"] {
+  --card-from: rgba(9, 28, 32, 0.92);
+  --card-to: rgba(4, 11, 15, 0.95);
+  --border: #52c7bf;
+}
+
 .backend-shell[data-game="space_invaders"] {
   --theme-bg-1: #0d0615;
   --theme-bg-2: #040507;
@@ -267,6 +305,27 @@ h2,
   color: var(--foreground);
 }
 
+.controls-card .mode-select {
+  color: var(--controller-text);
+}
+
+.controls-card .mode-select {
+  border-color: #c89b62;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), transparent 26%),
+    linear-gradient(180deg, rgba(111, 90, 74, 0.84), rgba(59, 48, 40, 0.94));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.25),
+    0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.controls-card .ui-button--outline {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 24%),
+    linear-gradient(180deg, #675345, #3f342d);
+}
+
 .ui-button--outline:not(:disabled):hover,
 .mode-select:hover:not(:disabled),
 .language-option:hover,
@@ -308,7 +367,6 @@ h2,
 .controls-card .muted,
 .controls-card .mode-vs,
 .controls-card .ui-button,
-.controls-card .mode-select,
 .controls-card .ui-input,
 .controls-card kbd,
 .controls-card .stat,
@@ -320,7 +378,6 @@ h2,
 .controls-card .upload-block,
 .controls-card .control-instruction,
 .controls-card .stat,
-.controls-card .mode-select,
 .controls-card .ui-input {
   border-color: #c89b62;
   background:
@@ -337,12 +394,6 @@ h2,
     linear-gradient(180deg, rgba(255, 181, 77, 0.3), rgba(153, 75, 27, 0.4)),
     linear-gradient(180deg, #6f5a4a, #40352d);
   color: #fff1b8;
-}
-
-.controls-card .ui-button--outline {
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 24%),
-    linear-gradient(180deg, #675345, #3f342d);
 }
 
 .game-card[data-game="pong"] {

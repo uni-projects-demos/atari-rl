@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "O kargañ ar c'hoarioù enrollet…",
   "app.catalogRequestFailed": "C'hwitet eo goulenn ar c'hatalog ({status})",
   "header.actions": "Oberoù al lec'hienn",
@@ -59,6 +59,6 @@
   "arena.modelI": "Patrom I",
   "arena.modelII": "Patrom II",
   "arena.loaded": "Karget",
-  "seo.tab.home": "Atari Arena | C'hoarioù hegerz",
-  "seo.tab.game": "{game} | C'hoari | {app}"
+  "seo.tab.home": "Atari RL | Priziañ patromoù ha c’hoari",
+  "seo.tab.game": "C’hoari {game} | {app}"
 }

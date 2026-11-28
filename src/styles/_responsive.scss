@@ -1,8 +1,11 @@
 @media (min-width: 961px) {
   .backend-shell {
+    padding: 16px 0;
+  }
+
+  .backend-shell[data-view="game"] {
     height: 100dvh;
     min-height: 0;
-    padding: 16px 0;
   }
 
   .backend-header {
@@ -55,6 +58,12 @@
   .arena-back-header {
     display: inline-flex;
     margin-right: auto;
+  }
+}
+
+@media (min-width: 621px) {
+  .game-grid:has(> .game-card:nth-child(4):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

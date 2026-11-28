@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Kulayishwa imidlalo ebhalisiwe…",
   "app.catalogRequestFailed": "Isicelo sekhathalogi sehlulekile ({status})",
   "header.actions": "Izenzo zesayithi",
@@ -29,7 +29,7 @@
   "arena.reset": "Setha kabusha",
   "arena.controls": "Izilawuli",
   "arena.move": "Hamba",
-  "arena.fireServe": "Dubula / serve",
+  "arena.fireServe": "Dubula / qala ngokushaya ibhola",
   "arena.steps": "Izinyathelo",
   "arena.action": "Isenzo",
   "status.noModel": "Ayikho imodeli",
@@ -40,7 +40,7 @@
   "status.resetting": "Isetha kabusha…",
   "status.stopped": "Imisiwe",
   "status.error": "Iphutha",
-  "error.backendStart": "I-backend ayikwazanga ukuqala lo mdlalo.",
+  "error.backendStart": "Lo mdlalo awukwazanga ukuqala.",
   "error.modelLoad": "Ukulayisha imodeli kwehlulekile",
   "error.upload": "Ukulayisha phezulu kwehlulekile",
   "error.game": "Iphutha lomdlalo",
@@ -59,6 +59,6 @@
   "arena.modelI": "Imodeli I",
   "arena.modelII": "Imodeli II",
   "arena.loaded": "Kulayishiwe",
-  "seo.tab.home": "Atari Arena | Imidlalo etholakalayo",
-  "seo.tab.game": "{game} | Dlala | {app}"
+  "seo.tab.home": "Atari RL | Hlola amamodeli bese udlala",
+  "seo.tab.game": "Dlala {game} | {app}"
 }

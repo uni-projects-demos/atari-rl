@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Đang tải các trò chơi đã đăng ký…",
   "app.catalogRequestFailed": "Yêu cầu danh mục thất bại ({status})",
   "header.actions": "Thao tác trang",
@@ -59,6 +59,6 @@
   "arena.modelI": "Mô hình I",
   "arena.modelII": "Mô hình II",
   "arena.loaded": "Đã tải",
-  "seo.tab.home": "Atari Arena | Đánh giá mô hình và chơi",
+  "seo.tab.home": "Atari RL | Đánh giá mô hình và chơi",
   "seo.tab.game": "Chơi {game} | {app}"
 }

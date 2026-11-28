@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "નોંધાયેલ રમતો લોડ થઈ રહી છે…",
   "app.catalogRequestFailed": "કેટલોગ વિનંતી નિષ્ફળ ({status})",
   "header.actions": "સાઇટ ક્રિયાઓ",
@@ -59,6 +59,6 @@
   "arena.modelI": "મોડેલ I",
   "arena.modelII": "મોડેલ II",
   "arena.loaded": "લોડ થયું",
-  "seo.tab.home": "Atari Arena | મોડેલોનું મૂલ્યાંકન કરો અને રમો",
+  "seo.tab.home": "Atari RL | મોડેલોનું મૂલ્યાંકન કરો અને રમો",
   "seo.tab.game": "{game} રમો | {app}"
 }

@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Теркәлгән уйындар йөкләнә…",
   "app.catalogRequestFailed": "Каталог һорауы уңышһыҙ булды ({status})",
   "header.actions": "Сайт ғәмәлдәре",
@@ -8,7 +8,7 @@
   "i18n.searchLanguages": "Телдәрҙе эҙләү",
   "i18n.noLanguagesFound": "Телдәр табылманы",
   "repository.open": "GitHub репозиторийын асыу",
-  "mode.title": "Уйын Режим",
+  "mode.title": "Уйын режимы",
   "mode.vs": "vs",
   "mode.left": "Һул",
   "mode.right": "Уң",
@@ -40,11 +40,11 @@
   "status.resetting": "Яңынан көйләнә…",
   "status.stopped": "Туҡтатылды",
   "status.error": "Хата",
-  "error.backendStart": "Backend был матчты башлай алманы.",
+  "error.backendStart": "Был матчты башлап булманы.",
   "error.modelLoad": "Моделде йөкләү уңышһыҙ",
   "error.upload": "Ебәреү уңышһыҙ",
   "error.game": "Уйын хатаһы",
-  "error.noTrainedModel": "Өйрәтелгән модель мөмкин түгел.",
+  "error.noTrainedModel": "Өйрәтелгән модель юҡ.",
   "score.model": "МОДЕЛЬ",
   "score.you": "ҺЕҘ",
   "score.game": "УЙЫН",
@@ -58,7 +58,7 @@
   "games.space_invaders.label": "Atari Space Invaders",
   "arena.modelI": "Модель I",
   "arena.modelII": "Модель II",
-  "arena.loaded": "Йөкләү",
-  "seo.tab.home": "Atari Arena | Булған уйындар",
-  "seo.tab.game": "{game} | Уйнарға | {app}"
+  "arena.loaded": "Йөкләнде",
+  "seo.tab.home": "Atari RL | Моделдәрҙе баһалағыҙ һәм уйнағыҙ",
+  "seo.tab.game": "{game} уйнағыҙ | {app}"
 }

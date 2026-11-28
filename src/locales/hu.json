@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Regisztrált játékok betöltése…",
   "app.catalogRequestFailed": "A katalóguskérés sikertelen ({status})",
   "header.actions": "Webhelyműveletek",
@@ -17,7 +17,7 @@
   "mode.game": "Játék",
   "library.availableGames": "Elérhető játékok",
   "library.unavailable": "Nem elérhető",
-  "library.play": "Játék",
+  "library.play": "Játssz",
   "library.noCompatibleGames": "Egyetlen regisztrált játék sem támogatja ezt a mérkőzésmódot.",
   "arena.back": "Aréna",
   "arena.load": "Betöltés",
@@ -26,7 +26,7 @@
   "arena.gameSpeed": "Játéksebesség · {fps} FPS",
   "arena.start": "Indítás",
   "arena.stop": "Leállítás",
-  "arena.reset": "Reset",
+  "arena.reset": "Visszaállítás",
   "arena.controls": "Vezérlők",
   "arena.move": "Mozgás",
   "arena.fireServe": "Tűz / szerva",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modell I",
   "arena.modelII": "Modell II",
   "arena.loaded": "Betöltve",
-  "seo.tab.home": "Atari Arena | Modellek értékelése és játék",
+  "seo.tab.home": "Atari RL | Modellek értékelése és játék",
   "seo.tab.game": "Játssz a {game} játékkal | {app}"
 }

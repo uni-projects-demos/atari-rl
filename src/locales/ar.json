@@ -1,11 +1,11 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "جارٍ تحميل الألعاب المسجلة…",
   "app.catalogRequestFailed": "فشل طلب الكتالوج ({status})",
   "header.actions": "إجراءات الموقع",
   "i18n.language": "اللغة",
   "i18n.close": "إغلاق",
-  "i18n.searchLanguages": "لغات البحث",
+  "i18n.searchLanguages": "البحث عن لغة",
   "i18n.noLanguagesFound": "لم يتم العثور على لغات",
   "repository.open": "فتح مستودع GitHub",
   "mode.title": "وضع اللعبة",
@@ -40,7 +40,7 @@
   "status.resetting": "جارٍ إعادة الضبط…",
   "status.stopped": "متوقف",
   "status.error": "خطأ",
-  "error.backendStart": "تعذر على الخلفية بدء هذه المباراة.",
+  "error.backendStart": "تعذّر على نظام اللعبة بدء هذه المباراة.",
   "error.modelLoad": "فشل تحميل النموذج",
   "error.upload": "فشل الرفع",
   "error.game": "خطأ في اللعبة",
@@ -59,6 +59,6 @@
   "arena.modelI": "النموذج I",
   "arena.modelII": "النموذج II",
   "arena.loaded": "تم التحميل",
-  "seo.tab.home": "Atari Arena | قيّم النماذج والعب",
+  "seo.tab.home": "Atari RL | قيّم النماذج والعب",
   "seo.tab.game": "العب {game} | {app}"
 }

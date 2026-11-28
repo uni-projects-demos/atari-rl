@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Registrierte Spiele werden geladen…",
   "app.catalogRequestFailed": "Kataloganfrage fehlgeschlagen ({status})",
   "header.actions": "Website-Aktionen",
@@ -24,7 +24,7 @@
   "arena.uploadAndUseModel": "Hochladen",
   "arena.uploading": "Wird hochgeladen…",
   "arena.gameSpeed": "Spielgeschwindigkeit · {fps} FPS",
-  "arena.start": "Spielen",
+  "arena.start": "Starten",
   "arena.stop": "Stopp",
   "arena.reset": "Zurücksetzen",
   "arena.controls": "Steuerung",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modell I",
   "arena.modelII": "Modell II",
   "arena.loaded": "Geladen",
-  "seo.tab.home": "Atari Arena | KI-Modelle testen und spielen",
+  "seo.tab.home": "Atari RL | KI-Modelle testen und spielen",
   "seo.tab.game": "{game} spielen | {app}"
 }

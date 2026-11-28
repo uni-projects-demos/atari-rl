@@ -1,12 +1,12 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Ń gba àwọn eré tí a forúkọsílẹ̀…",
   "app.catalogRequestFailed": "Ìbéèrè katalogi kuna ({status})",
   "header.actions": "Àwọn ìṣe ojúlé",
   "i18n.language": "Ede",
-  "i18n.close": "Sunmọ",
-  "i18n.searchLanguages": "Wa awọn ede",
-  "i18n.noLanguagesFound": "Ko si awọn ede ti a rii",
+  "i18n.close": "Pa á dé",
+  "i18n.searchLanguages": "Wá àwọn èdè",
+  "i18n.noLanguagesFound": "Kò sí èdè kankan tí a rí",
   "repository.open": "Ṣí ibi ipamọ GitHub",
   "mode.title": "Ìpo eré",
   "mode.vs": "vs",
@@ -29,7 +29,7 @@
   "arena.reset": "Tunto",
   "arena.controls": "Àwọn ìṣàkóso",
   "arena.move": "Gbé",
-  "arena.fireServe": "Ta / serve",
+  "arena.fireServe": "Yìnbọn / kọ́kọ́ lu bọ́ọ̀lù",
   "arena.steps": "Ìgbésẹ̀",
   "arena.action": "Ìṣe",
   "status.noModel": "Kò sí àwòṣe",
@@ -40,7 +40,7 @@
   "status.resetting": "Ń tún ṣètò…",
   "status.stopped": "Dúró",
   "status.error": "Àṣìṣe",
-  "error.backendStart": "Backend kò lè bẹ̀rẹ̀ ìdíje yìí.",
+  "error.backendStart": "Ètò náà kò lè bẹ̀rẹ̀ ìdíje yìí.",
   "error.modelLoad": "Gbigba àwòṣe kuna",
   "error.upload": "Gbigbe sókè kuna",
   "error.game": "Àṣìṣe eré",
@@ -59,6 +59,6 @@
   "arena.modelI": "Àwòṣe I",
   "arena.modelII": "Àwòṣe II",
   "arena.loaded": "Ti kojọpọ",
-  "seo.tab.home": "Atari Arena | Àwọn eré tó wà",
-  "seo.tab.game": "{game} | Ṣeré | {app}"
+  "seo.tab.home": "Atari RL | Ṣe àyẹ̀wò àwọn àwòṣe, kí o sì ṣeré",
+  "seo.tab.game": "Ṣeré {game} | {app}"
 }

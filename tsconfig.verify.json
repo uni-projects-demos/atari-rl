@@ -3,7 +3,7 @@
   "compilerOptions": {
     "paths": {
       "@/*": ["./src/*"],
-      "@atari-arena/browser": ["./types/atari-arena-browser.d.ts"]
+      "@atari-rl/browser": ["./types/atari-rl-browser.d.ts"]
     }
   },
   "include": ["src", "vite.config.ts", "types"],

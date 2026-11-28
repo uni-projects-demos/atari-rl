@@ -6,6 +6,8 @@
     "../multiplayer/ice_hockey/games.json",
     "../multiplayer/tennis/games.json",
     "../singleplayer/breakout/games.json",
+    "../singleplayer/river_raid/games.json",
+    "../singleplayer/seaquest/games.json",
     "../singleplayer/space_invaders/games.json"
   ],
   "ale_module": "vendor/ale/ale.js",

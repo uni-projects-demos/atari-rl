@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Načítavajú sa registrované hry…",
   "app.catalogRequestFailed": "Požiadavka na katalóg zlyhala ({status})",
   "header.actions": "Akcie stránky",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Načítané",
-  "seo.tab.home": "Atari Arena | Hodnoťte modely a hrajte",
+  "seo.tab.home": "Atari RL | Hodnoťte modely a hrajte",
   "seo.tab.game": "Zahrajte si {game} | {app}"
 }

@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "טוען משחקים רשומים…",
   "app.catalogRequestFailed": "בקשת הקטלוג נכשלה ({status})",
   "header.actions": "פעולות אתר",
@@ -40,7 +40,7 @@
   "status.resetting": "מאפס…",
   "status.stopped": "נעצר",
   "status.error": "שגיאה",
-  "error.backendStart": "הצד האחורי לא הצליח להתחיל את המשחק הזה.",
+  "error.backendStart": "מערכת המשחק לא הצליחה להתחיל את המשחק הזה.",
   "error.modelLoad": "טעינת המודל נכשלה",
   "error.upload": "ההעלאה נכשלה",
   "error.game": "שגיאת משחק",
@@ -59,6 +59,6 @@
   "arena.modelI": "מודל I",
   "arena.modelII": "מודל II",
   "arena.loaded": "נטען",
-  "seo.tab.home": "Atari Arena | הערכת מודלים ומשחק",
+  "seo.tab.home": "Atari RL | הערכת מודלים ומשחק",
   "seo.tab.game": "שחקו ב־{game} | {app}"
 }

@@ -1,7 +1,7 @@
 use crate::frame::MAX_FRAME_DIMENSION;
 use crate::types::DEFAULT_MAX_CYCLES;
 use crate::{
-    ArenaError, Catalog, ControlMapping, Direction, EmulatorKind, GameInfo, GameSpec, InputSpec,
+    Catalog, ControlMapping, Direction, EmulatorKind, ErrorRL, GameInfo, GameSpec, InputSpec,
     Manifest, ModeInfo, ModeSpec, ModelInfo, ModelSpec, OutputKind, PlayerKind, PlayerSlot,
     PolicySpec, Profile, Result, Scoring, Side, UserControls,
 };
@@ -48,10 +48,16 @@ pub(crate) fn joystick_controls() -> Vec<ControlMapping> {
 }
 
 #[derive(Deserialize)]
+#[serde(rename_all = "snake_case")]
+enum ModePreset {
+    SingleplayerJoystick,
+}
+#[derive(Deserialize)]
 #[serde(untagged)]
 enum ModeSource {
     Inline(Vec<ModeSpec>),
     Template(Box<ModeTemplate>),
+    Preset(ModePreset),
 }
 pub(crate) fn deserialize_modes<'de, D: Deserializer<'de>>(
     deserializer: D,
@@ -59,6 +65,12 @@ pub(crate) fn deserialize_modes<'de, D: Deserializer<'de>>(
     Ok(match ModeSource::deserialize(deserializer)? {
         ModeSource::Inline(modes) => modes,
         ModeSource::Template(template) => template.modes().map_err(serde::de::Error::custom)?,
+        ModeSource::Preset(ModePreset::SingleplayerJoystick) => {
+            serde_json::from_str::<Vec<ModeSpec>>(include_str!(
+                "../../singleplayer/joystick-modes.json"
+            ))
+            .map_err(serde::de::Error::custom)?
+        }
     })
 }
 #[derive(Deserialize)]
@@ -80,7 +92,7 @@ impl ModeTemplate {
             || self.opponent.side != Side::Right
             || self.opponent.agent_index != 1
         {
-            return Err(ArenaError::Configuration("Arena mode templates require a second_0 model on the right at agent index 1; use inline modes for custom slots".into()));
+            return Err(ErrorRL::Configuration("RL mode templates require a second_0 model on the right at agent index 1; use inline modes for custom slots".into()));
         }
         let first: PlayerSlot = PlayerSlot {
             key: "first_0".into(),
@@ -198,25 +210,23 @@ mod source {
                     ManifestSource::Inline(manifest) => manifest,
                     ManifestSource::Modules(src) => {
                         let parent: &Path = path.parent().ok_or_else(|| {
-                            ArenaError::Configuration("Missing catalog directory".into())
+                            ErrorRL::Configuration("Missing catalog directory".into())
                         })?;
                         let root: PathBuf =
                             parent
                                 .join("..")
                                 .canonicalize()
                                 .map_err(|error: std::io::Error| {
-                                    ArenaError::Configuration(error.to_string())
+                                    ErrorRL::Configuration(error.to_string())
                                 })?;
                         let mut games: Vec<GameSpec> = Vec::with_capacity(src.games.len());
                         for name in src.games {
                             let module: PathBuf = parent.join(name).canonicalize().map_err(
-                                |error: std::io::Error| {
-                                    ArenaError::Configuration(error.to_string())
-                                },
+                                |error: std::io::Error| ErrorRL::Configuration(error.to_string()),
                             )?;
                             let relative: &Path = module.strip_prefix(&root).map_err(
                                 |_: std::path::StripPrefixError| {
-                                    ArenaError::Configuration(
+                                    ErrorRL::Configuration(
                                         "Game module must be inside engine".into(),
                                     )
                                 },
@@ -228,7 +238,7 @@ mod source {
                                 .any(|mode: &ModeSpec| mode.emulator == EmulatorKind::MultiAle)
                                 && !relative.starts_with("multiplayer")
                             {
-                                return Err(ArenaError::Configuration(format!(
+                                return Err(ErrorRL::Configuration(format!(
                                     "Two-player game {} must be under multiplayer",
                                     game.key
                                 )));
@@ -249,10 +259,10 @@ mod source {
     }
     fn read<T: serde::de::DeserializeOwned>(path: &Path) -> Result<T> {
         let bytes: Vec<u8> = fs::read(path).map_err(|error: std::io::Error| {
-            ArenaError::Configuration(format!("{}: {error}", path.display()))
+            ErrorRL::Configuration(format!("{}: {error}", path.display()))
         })?;
         serde_json::from_slice(&bytes).map_err(|error: serde_json::Error| {
-            ArenaError::Configuration(format!("{}: {error}", path.display()))
+            ErrorRL::Configuration(format!("{}: {error}", path.display()))
         })
     }
 }
@@ -260,7 +270,7 @@ mod source {
 impl Manifest {
     pub fn validate(&self) -> Result<()> {
         if self.version != 1 || self.games.is_empty() {
-            return Err(ArenaError::Configuration(
+            return Err(ErrorRL::Configuration(
                 "Expected version 1 and at least one game".into(),
             ));
         }
@@ -277,7 +287,7 @@ impl Manifest {
         self.games
             .iter()
             .find(|game: &&GameSpec| game.key == key)
-            .ok_or_else(|| ArenaError::Request(format!("Unknown game: {key}")))
+            .ok_or_else(|| ErrorRL::Request(format!("Unknown game: {key}")))
     }
     pub fn catalog(&self) -> Catalog {
         Catalog {
@@ -326,26 +336,26 @@ impl GameSpec {
         self.modes
             .iter()
             .find(|mode: &&ModeSpec| mode.key == key)
-            .ok_or_else(|| ArenaError::Request(format!("Unknown {} mode: {key}", self.key)))
+            .ok_or_else(|| ErrorRL::Request(format!("Unknown {} mode: {key}", self.key)))
     }
     pub fn profile(&self, key: &str) -> Result<&Profile> {
         self.profiles
             .iter()
             .find(|profile: &&Profile| profile.key == key)
-            .ok_or_else(|| ArenaError::Request(format!("Unknown {} profile: {key}", self.key)))
+            .ok_or_else(|| ErrorRL::Request(format!("Unknown {} profile: {key}", self.key)))
     }
     pub fn model(&self, key: &str) -> Result<&ModelSpec> {
         self.models
             .iter()
             .find(|model: &&ModelSpec| model.id == key)
-            .ok_or_else(|| ArenaError::Request(format!("Unknown {} model: {key}", self.key)))
+            .ok_or_else(|| ErrorRL::Request(format!("Unknown {} model: {key}", self.key)))
     }
     pub fn default_model(&self) -> Result<&ModelSpec> {
         self.models
             .iter()
             .find(|model: &&ModelSpec| model.default)
             .or_else(|| self.models.first())
-            .ok_or_else(|| ArenaError::Request(format!("{} has no models", self.key)))
+            .ok_or_else(|| ErrorRL::Request(format!("{} has no models", self.key)))
     }
     pub fn action_name(&self, action: u32) -> String {
         self.action_names
@@ -355,7 +365,7 @@ impl GameSpec {
     }
     pub fn validate_action(&self, action: u32) -> Result<()> {
         if action as usize >= self.action_names.len() {
-            Err(ArenaError::Request(format!(
+            Err(ErrorRL::Request(format!(
                 "Invalid {} action: {action}",
                 self.key
             )))
@@ -369,7 +379,7 @@ impl GameSpec {
             || self.action_names.is_empty()
             || self.modes.is_empty()
         {
-            return Err(ArenaError::Configuration(format!(
+            return Err(ErrorRL::Configuration(format!(
                 "Incomplete game: {}",
                 self.key
             )));
@@ -394,7 +404,7 @@ impl GameSpec {
         for profile in &self.profiles {
             if !profile.frame_skip.is_valid() || !(0.0..=1.0).contains(&profile.repeat_action_prob)
             {
-                return Err(ArenaError::Configuration(format!(
+                return Err(ErrorRL::Configuration(format!(
                     "Invalid profile: {}",
                     profile.key
                 )));
@@ -414,7 +424,7 @@ impl GameSpec {
     fn validate_mode(&self, mode: &ModeSpec) -> Result<()> {
         mode.scoring.validate()?;
         if mode.players.is_empty() || mode.players.len() > 4 || mode.max_cycles == 0 {
-            return Err(ArenaError::Configuration(format!(
+            return Err(ErrorRL::Configuration(format!(
                 "Invalid player count/cycle limit: {}",
                 mode.key
             )));
@@ -434,12 +444,12 @@ impl GameSpec {
             .map(|player: &PlayerSlot| player.agent_index)
             .collect();
         if idxs != (0..mode.players.len()).collect::<BTreeSet<usize>>() {
-            return Err(ArenaError::Configuration(
+            return Err(ErrorRL::Configuration(
                 "Agent indices must be unique and contiguous".into(),
             ));
         }
         if mode.emulator == EmulatorKind::Ale && mode.players.len() != 1 {
-            return Err(ArenaError::Configuration(
+            return Err(ErrorRL::Configuration(
                 "ALE needs one controllable player".into(),
             ));
         }
@@ -453,7 +463,7 @@ impl GameSpec {
     }
     fn validate_player(&self, player: &PlayerSlot) -> Result<()> {
         if !player.action_map.is_empty() && player.action_map.len() != self.action_names.len() {
-            return Err(ArenaError::Configuration(
+            return Err(ErrorRL::Configuration(
                 "Action map must cover every action".into(),
             ));
         }
@@ -466,7 +476,7 @@ impl GameSpec {
                 region.validate(MAX_FRAME_DIMENSION, MAX_FRAME_DIMENSION)?;
             }
             if !colors.insert(swap.first) || !colors.insert(swap.second) {
-                return Err(ArenaError::Configuration(
+                return Err(ErrorRL::Configuration(
                     "Color swaps must be unambiguous".into(),
                 ));
             }
@@ -479,7 +489,7 @@ impl GameSpec {
             || model.n_actions as usize != self.action_names.len()
             || !input.is_valid()
         {
-            return Err(ArenaError::Configuration(format!(
+            return Err(ErrorRL::Configuration(format!(
                 "Invalid model: {}",
                 model.id
             )));
@@ -497,12 +507,12 @@ impl GameSpec {
         } = &model.policy
         {
             if url.is_empty() || input_name.is_empty() || output_name.is_empty() {
-                return Err(ArenaError::Configuration("Incomplete ONNX policy".into()));
+                return Err(ErrorRL::Configuration("Incomplete ONNX policy".into()));
             }
             if sha256.as_ref().is_some_and(|hash: &String| {
                 hash.len() != 64 || !hash.bytes().all(|val: u8| val.is_ascii_hexdigit())
             }) {
-                return Err(ArenaError::Configuration("Invalid model SHA-256".into()));
+                return Err(ErrorRL::Configuration("Invalid model SHA-256".into()));
             }
             if format.is_some()
                 && (input.width != 84
@@ -513,7 +523,7 @@ impl GameSpec {
                     || output_name != "action"
                     || !matches!(output, OutputKind::Action))
             {
-                return Err(ArenaError::Configuration(
+                return Err(ErrorRL::Configuration(
                     "Atari checkpoints require raw [1, 4, 84, 84] observations and an action output"
                         .into(),
                 ));
@@ -526,7 +536,7 @@ fn unique<'a>(vals: impl Iterator<Item = &'a str>, label: &str) -> Result<()> {
     let mut seen: BTreeSet<&'a str> = BTreeSet::new();
     for val in vals {
         if val.trim().is_empty() || !seen.insert(val) {
-            return Err(ArenaError::Configuration(format!(
+            return Err(ErrorRL::Configuration(format!(
                 "Empty/duplicate {label}: {val}"
             )));
         }

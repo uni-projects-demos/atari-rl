@@ -1,11 +1,11 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "登録済みゲームを読み込んでいます…",
   "app.catalogRequestFailed": "カタログのリクエストに失敗しました（{status}）",
   "header.actions": "サイトの操作",
   "i18n.language": "言語",
   "i18n.close": "閉じる",
-  "i18n.searchLanguages": "検索言語",
+  "i18n.searchLanguages": "言語を検索",
   "i18n.noLanguagesFound": "言語が見つかりません",
   "repository.open": "GitHub リポジトリを開く",
   "mode.title": "ゲームモード",
@@ -59,6 +59,6 @@
   "arena.modelI": "モデル I",
   "arena.modelII": "モデル II",
   "arena.loaded": "読み込み済み",
-  "seo.tab.home": "Atari Arena | モデルを評価してプレイ",
+  "seo.tab.home": "Atari RL | モデルを評価してプレイ",
   "seo.tab.game": "{game}をプレイ | {app}"
 }

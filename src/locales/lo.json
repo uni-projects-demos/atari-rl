@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "ກຳລັງໂຫຼດເກມທີ່ລົງທະບຽນ…",
   "app.catalogRequestFailed": "ຄຳຂໍລາຍການລົ້ມເຫຼວ ({status})",
   "header.actions": "ການດຳເນີນການເວັບໄຊ",
@@ -40,7 +40,7 @@
   "status.resetting": "ກຳລັງຣີເຊັດ…",
   "status.stopped": "ຢຸດແລ້ວ",
   "status.error": "ຂໍ້ຜິດພາດ",
-  "error.backendStart": "Backend ບໍ່ສາມາດເລີ່ມການແຂ່ງຂັນນີ້ໄດ້.",
+  "error.backendStart": "ບໍ່ສາມາດເລີ່ມການແຂ່ງຂັນນີ້ໄດ້.",
   "error.modelLoad": "ໂຫຼດໂມເດວລົ້ມເຫຼວ",
   "error.upload": "ອັບໂຫຼດລົ້ມເຫຼວ",
   "error.game": "ຂໍ້ຜິດພາດເກມ",
@@ -59,6 +59,6 @@
   "arena.modelI": "ໂມເດວ I",
   "arena.modelII": "ໂມເດວ II",
   "arena.loaded": "ໂຫຼດແລ້ວ",
-  "seo.tab.home": "Atari Arena | ເກມທີ່ມີ",
-  "seo.tab.game": "{game} | ຫຼິ້ນ | {app}"
+  "seo.tab.home": "Atari RL | ປະເມີນໂມເດວ ແລະ ຫຼິ້ນເກມ",
+  "seo.tab.game": "ຫຼິ້ນ {game} | {app}"
 }

@@ -1,49 +1,94 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#342114" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#342114" />
+  <link rel="stylesheet" href="/src/styles/style.scss" />
 
-    <title>Atari Arena | Eval &amp; play models</title>
-    <meta
-      name="description"
-      content="Evaluate & play trained models against Atari game engines, users & other models. Play Atari Boxing, Breakout, Ice Hockey, Pong, Space Invaders, Tennis."
-    />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://uni-projects-demos.github.io/atari-arena/" />
+  <title>Atari RL | Eval &amp; Play</title>
+  <meta name="description" content="Play classic Atari games online and evaluate reinforcement learning (RL) models against game engines, human players and other AI models." />
+  <meta name="application-name" content="Atari RL" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://uni-projects-demos.github.io/atari-rl/" />
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Atari Arena" />
-    <meta property="og:title" content="Atari Arena | Eval &amp; play models" />
-    <meta property="og:description" content="Evaluate & play trained models against Atari game engines, users & other models. Play Atari Boxing, Breakout, Ice Hockey, Pong, Space Invaders, Tennis." />
-    <meta property="og:url" content="https://uni-projects-demos.github.io/atari-arena/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Atari RL" />
+  <meta property="og:title" content="Atari RL | Eval &amp; Play" />
+  <meta property="og:description" content="Play classic Atari games online and evaluate reinforcement learning (RL) models against game engines, human players and other AI models." />
+  <meta property="og:url" content="https://uni-projects-demos.github.io/atari-rl/" />
 
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Atari Arena | Eval &amp; play models" />
-    <meta name="twitter:description" content="Evaluate & play trained models against Atari game engines, users & other models. Play Atari Boxing, Breakout, Ice Hockey, Pong, Space Invaders, Tennis." />
+  <meta property="og:image" content="https://uni-projects-demos.github.io/atari-rl/imgs/og-img.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Atari RL game and reinforcement learning model evaluation interface" />
 
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NBF6D79G"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(...args) {
-        window.dataLayer.push(args);
-      }
-      gtag('js', new Date());
-    </script>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Atari RL | Eval &amp; Play" />
+  <meta name="twitter:description" content="Play classic Atari games online and evaluate reinforcement learning (RL) models against game engines, human players and other AI models." />
+  <meta name="twitter:image" content="https://uni-projects-demos.github.io/atari-rl/imgs/og-img.png" />
+  <meta name="twitter:image:alt" content="Atari RL game and reinforcement learning model evaluation interface" />
 
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Atari Arena",
-        "url": "https://uni-projects-demos.github.io/atari-arena/",
-        "description": "Evaluate & play trained models against Atari game engines, users & other models. Play Atari Boxing, Breakout, Ice Hockey, Pong, Space Invaders, Tennis."
-      }
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2EM4C1SPPS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    // biome-ignore lint/complexity/noArguments: Google gtag.js requires arguments object
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2EM4C1SPPS');
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://uni-projects-demos.github.io/atari-rl/#website",
+          "name": "Atari RL",
+          "alternateName": "Atari RL | Eval & Play",
+          "url": "https://uni-projects-demos.github.io/atari-rl/",
+          "description": "Play classic Atari games online and evaluate reinforcement learning (RL) models against game engines, human players and other AI models."
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://uni-projects-demos.github.io/atari-rl/#application",
+          "name": "Atari RL",
+          "url": "https://uni-projects-demos.github.io/atari-rl/",
+          "description": "Play classic Atari games online and evaluate reinforcement learning (RL) models against game engines, human players and other AI models.",
+          "applicationCategory": "GameApplication",
+          "applicationSubCategory": "Reinforcement learning model evaluation",
+          "operatingSystem": "Any",
+          "browserRequirements": "Requires JavaScript and WebAssembly for the browser runtime",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": 0
+          },
+          "featureList": [
+            "Classic Atari gameplay",
+            "Reinforcement learning model evaluation",
+            "Human versus game",
+            "Model versus game",
+            "Human versus model",
+            "Model versus model",
+            "ONNX model execution",
+            "Rust and WebAssembly browser runtime",
+            "Multilingual user interface"
+          ],
+          "isPartOf": {
+            "@id": "https://uni-projects-demos.github.io/atari-rl/#website"
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+<div id="root"></div>
+<noscript>
+  <p class="seo-noscript" lang="en">Enable JavaScript to play and evaluate RL models in Atari.</p>
+</noscript>
+<script type="module" src="/src/main.tsx"></script>
+</body>
 </html>

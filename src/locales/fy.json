@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Registrearre spultsjes wurde laden…",
   "app.catalogRequestFailed": "Katalogusoanfraach mislearre ({status})",
   "header.actions": "Side-aksjes",
@@ -59,6 +59,6 @@
   "arena.modelI": "Model I",
   "arena.modelII": "Model II",
   "arena.loaded": "Laden",
-  "seo.tab.home": "Atari Arena | Beskikbere spultsjes",
-  "seo.tab.game": "{game} | Spylje | {app}"
+  "seo.tab.home": "Atari RL | Beoardielje modellen en spylje",
+  "seo.tab.game": "Spylje {game} | {app}"
 }

@@ -118,10 +118,10 @@ export class AtariEnvironment {
         throw new Error("Invalid Atari ROM size");
       }
 
-      mod.FS.mkdirTree("/arena-roms");
-      mod.FS.writeFile("/arena-roms/game.bin", rom);
+      mod.FS.mkdirTree("/rl-roms");
+      mod.FS.writeFile("/rl-roms/game.bin", rom);
 
-      emu.loadROM("/arena-roms/game.bin");
+      emu.loadROM("/rl-roms/game.bin");
 
       if (cfg.emulator_mode !== null) {
         emu.setMode(cfg.emulator_mode);

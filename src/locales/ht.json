@@ -1,12 +1,12 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Ap chaje jwèt ki anrejistre…",
   "app.catalogRequestFailed": "Demann katalòg la echwe ({status})",
   "header.actions": "Aksyon sit la",
   "i18n.language": "Lang",
   "i18n.close": "Fèmen",
   "i18n.searchLanguages": "Chèche lang",
-  "i18n.noLanguagesFound": "Okenn lang pa jwenn",
+  "i18n.noLanguagesFound": "Pa jwenn okenn lang",
   "repository.open": "Louvri depo GitHub",
   "mode.title": "Mòd jwèt",
   "mode.vs": "vs",
@@ -37,10 +37,10 @@
   "status.loading": "Ap chaje…",
   "status.idle": "San aktivite",
   "status.playing": "Ap jwe",
-  "status.resetting": "Ap reset…",
+  "status.resetting": "Ap reyajiste…",
   "status.stopped": "Sispann",
   "status.error": "Erè",
-  "error.backendStart": "Backend la pa t kapab kòmanse match sa a.",
+  "error.backendStart": "Sistèm nan pa t kapab kòmanse match sa a.",
   "error.modelLoad": "Chajman modèl la echwe",
   "error.upload": "Voye a echwe",
   "error.game": "Erè jwèt",
@@ -58,7 +58,7 @@
   "games.space_invaders.label": "Atari Space Invaders",
   "arena.modelI": "Modèl I",
   "arena.modelII": "Modèl II",
-  "arena.loaded": "Chaje",
-  "seo.tab.home": "Atari Arena | Jwèt ki disponib",
-  "seo.tab.game": "{game} | Jwe | {app}"
+  "arena.loaded": "Li chaje",
+  "seo.tab.home": "Atari RL | Evalye modèl yo epi jwe",
+  "seo.tab.game": "Jwe {game} | {app}"
 }

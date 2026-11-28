@@ -25,8 +25,9 @@ export function routeFromLoc(): RouteState {
     : `${location.pathname}${location.search}`;
   const url: URL = new URL(raw, location.origin);
   const match: RegExpMatchArray | null = url.pathname.match(/^\/play\/([^/]+)\/?$/);
+  const gameKey: string | null = match ? decodeURIComponent(match[1]) : null;
   return {
-    gameKey: match ? decodeURIComponent(match[1]) : null,
+    gameKey: gameKey === "riverraid" ? "river_raid" : gameKey,
     modeKey: asModeKey(url.searchParams.get("mode")) ?? DEFAULT_MODE,
   };
 }

@@ -1,11 +1,11 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Registréiert Spiller gi gelueden…",
   "app.catalogRequestFailed": "Katalogufro ass feelgeschloen ({status})",
   "header.actions": "Säitenaktiounen",
   "i18n.language": "Sprooch",
   "i18n.close": "Zoumaachen",
-  "i18n.searchLanguages": "Sich Sproochen",
+  "i18n.searchLanguages": "Sprooche sichen",
   "i18n.noLanguagesFound": "Keng Sprooche fonnt",
   "repository.open": "GitHub-Repository opmaachen",
   "mode.title": "Spillmodus",
@@ -24,7 +24,7 @@
   "arena.uploadAndUseModel": "Eroplueden",
   "arena.uploading": "Gëtt eropgelueden…",
   "arena.gameSpeed": "Spillgeschwindegkeet · {fps} FPS",
-  "arena.start": "Spillen",
+  "arena.start": "Starten",
   "arena.stop": "Stop",
   "arena.reset": "Zerécksetzen",
   "arena.controls": "Steierung",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modell I",
   "arena.modelII": "Modell II",
   "arena.loaded": "Gelueden",
-  "seo.tab.home": "Atari Arena | Verfügbar Spiller",
-  "seo.tab.game": "{game} | Spillen | {app}"
+  "seo.tab.home": "Atari RL | Modeller bewäerten a spillen",
+  "seo.tab.game": "{game} spillen | {app}"
 }

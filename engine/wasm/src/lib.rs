@@ -1,9 +1,9 @@
-use arena_core::{
-    ArenaError, Catalog, CheckpointFormat, ClientMessage, Direction, Engine, EnvironmentConfig,
+use js_sys::{Float32Array, Promise, Uint32Array};
+use rl_core::{
+    Catalog, CheckpointFormat, ClientMessage, Direction, Engine, EnvironmentConfig, ErrorRL,
     FramePacket, Host, Manifest, ModelSpec, Observation, Result, Side, StartRequest,
     StartedMetadata, Transition,
 };
-use js_sys::{Float32Array, Promise, Uint32Array};
 use serde::{Serialize, de::DeserializeOwned};
 use wasm_bindgen::prelude::*;
 use wasm_bindgen_futures::JsFuture;
@@ -84,7 +84,7 @@ impl Host for HostBridge {
                     && *value <= f64::from(u32::MAX)
                     && value.fract() == 0.0
             })
-            .ok_or_else(|| ArenaError::Inference("Expected an integer action".into()))?;
+            .ok_or_else(|| ErrorRL::Inference("Expected an integer action".into()))?;
         Ok(action as u32)
     }
 }
@@ -132,9 +132,8 @@ impl Session {
 }
 #[wasm_bindgen(unchecked_return_type = "Manifest")]
 pub fn validate_manifest(json: &str) -> JsResult<JsValue> {
-    let manifest: Manifest = serde_json::from_str(json).map_err(|error: serde_json::Error| {
-        js_error(ArenaError::Configuration(error.to_string()))
-    })?;
+    let manifest: Manifest = serde_json::from_str(json)
+        .map_err(|error: serde_json::Error| js_error(ErrorRL::Configuration(error.to_string())))?;
     manifest.validate().map_err(js_error)?;
     encode(&manifest).map_err(js_error)
 }
@@ -148,7 +147,7 @@ pub fn catalog(#[wasm_bindgen(unchecked_param_type = "Manifest")] m: JsValue) ->
 #[wasm_bindgen(unchecked_return_type = "ClientMessage")]
 pub fn parse_message(json: &str) -> JsResult<JsValue> {
     let msg: ClientMessage = serde_json::from_str(json)
-        .map_err(|error: serde_json::Error| js_error(ArenaError::Request(error.to_string())))?;
+        .map_err(|error: serde_json::Error| js_error(ErrorRL::Request(error.to_string())))?;
     encode(&msg).map_err(js_error)
 }
 #[wasm_bindgen]
@@ -158,7 +157,7 @@ pub fn checkpoint_to_onnx(
     actions: u32,
 ) -> JsResult<Vec<u8>> {
     let format: CheckpointFormat = decode(format).map_err(js_error)?;
-    arena_core::checkpoint_to_onnx(bytes, format, actions).map_err(js_error)
+    rl_core::checkpoint_to_onnx(bytes, format, actions).map_err(js_error)
 }
 fn encode<T: Serialize>(value: &T) -> Result<JsValue> {
     value
@@ -167,13 +166,13 @@ fn encode<T: Serialize>(value: &T) -> Result<JsValue> {
                 .serialize_maps_as_objects(true)
                 .serialize_missing_as_null(true),
         )
-        .map_err(|error: serde_wasm_bindgen::Error| ArenaError::Host(error.to_string()))
+        .map_err(|error: serde_wasm_bindgen::Error| ErrorRL::Host(error.to_string()))
 }
 fn decode<T: DeserializeOwned>(value: JsValue) -> Result<T> {
     serde_wasm_bindgen::from_value(value)
-        .map_err(|error: serde_wasm_bindgen::Error| ArenaError::Host(error.to_string()))
+        .map_err(|error: serde_wasm_bindgen::Error| ErrorRL::Host(error.to_string()))
 }
-fn host_error(error: JsValue) -> ArenaError {
+fn host_error(error: JsValue) -> ErrorRL {
     let msg: String = error
         .as_string()
         .or_else(|| {
@@ -182,8 +181,8 @@ fn host_error(error: JsValue) -> ArenaError {
                 .and_then(|value: JsValue| value.as_string())
         })
         .unwrap_or_else(|| format!("{error:?}"));
-    ArenaError::Host(msg)
+    ErrorRL::Host(msg)
 }
-fn js_error(error: ArenaError) -> JsValue {
+fn js_error(error: ErrorRL) -> JsValue {
     js_sys::Error::new(&error.to_string()).into()
 }

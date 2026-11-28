@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "ثبت شوې لوبې پورته کېږي…",
   "app.catalogRequestFailed": "د کتلاګ غوښتنه ناکامه شوه ({status})",
   "header.actions": "د سایټ کړنې",
@@ -40,7 +40,7 @@
   "status.resetting": "بیا تنظیمېږي…",
   "status.stopped": "درول شوی",
   "status.error": "تېروتنه",
-  "error.backendStart": "Backend دا سیالي پیل نه کړای شوه.",
+  "error.backendStart": "دا سیالي پیل نه شوه.",
   "error.modelLoad": "د ماډل پورته کول ناکام شول",
   "error.upload": "اپلوډ ناکام شو",
   "error.game": "د لوبې تېروتنه",
@@ -59,6 +59,6 @@
   "arena.modelI": "ماډل I",
   "arena.modelII": "ماډل II",
   "arena.loaded": "پورته شو",
-  "seo.tab.home": "Atari Arena | شته لوبې",
-  "seo.tab.game": "{game} | ولوبوئ | {app}"
+  "seo.tab.home": "Atari RL | ماډلونه وارزوئ او لوبه وکړئ",
+  "seo.tab.game": "{game} ولوبوئ | {app}"
 }

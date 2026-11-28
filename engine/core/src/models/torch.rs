@@ -247,7 +247,6 @@ impl<'a> Pickle<'a> {
                     parser.push(val)?;
                 }
                 b'b' => {
-                    // Object state is metadata. It never changes a tensor's bytes or runs code.
                     parser.pop()?;
                     parser.top()?;
                 }
@@ -310,7 +309,6 @@ impl<'a> Pickle<'a> {
             }
             return Err(invalid("Invalid checkpoint parameter"));
         }
-        // Optimizer and NumPy metadata are opaque, never callable.
         Ok(Value::Other)
     }
     fn dimensions(&self, id: usize) -> Result<Vec<usize>> {

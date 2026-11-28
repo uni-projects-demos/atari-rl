@@ -1,0 +1,64 @@
+{
+  "key": "seaquest",
+  "label": "Atari Seaquest",
+  "description": "Classic Atari Seaquest.",
+  "rom_url": "roms/seaquest.bin",
+  "default_profile": "seaquest-noframeskip-v4",
+  "profiles": [
+    {
+      "key": "seaquest-noframeskip-v4",
+      "label": "SeaquestNoFrameskip-v4",
+      "frame_skip": 4,
+      "repeat_action_prob": 0.0
+    },
+    {
+      "key": "ale-seaquest-v5",
+      "label": "ALE/Seaquest-v5",
+      "frame_skip": 4,
+      "repeat_action_prob": 0.25
+    }
+  ],
+  "modes": "singleplayer_joystick",
+  "models": [
+    {
+      "id": "default",
+      "name": "Seaquest APPO \u00b7 2B steps",
+      "policy": {
+        "type": "onnx",
+        "url": "https://huggingface.co/edbeeching/atari_seaquest_3333/resolve/3ac29a26d715a52f810a39cb62bd1e4e9f1a36c5/checkpoint_p0/checkpoint_000976624_2000125952.pth",
+        "input_name": "observation",
+        "output_name": "action",
+        "output": "action",
+        "format": "sample_factory",
+        "sha256": "76ecc7f352d5b85a3eb5c37610a1495a355df119093321de9839d36cff8ecb50"
+      },
+      "n_actions": 18,
+      "profile": "seaquest-noframeskip-v4",
+      "input": {
+        "width": 84,
+        "height": 84,
+        "history": 4,
+        "scale": 1,
+        "padding": "repeat",
+        "grayscale_order": "after_resize"
+      },
+      "default": true
+    },
+    {
+      "id": "dqn",
+      "name": "SeaquestNoFrameskip-v4 DQN",
+      "policy": {
+        "type": "onnx",
+        "url": "https://huggingface.co/sb3/dqn-SeaquestNoFrameskip-v4/resolve/4173d060950e4b637c69cbce3cbe8d88285ab028/dqn-SeaquestNoFrameskip-v4.zip",
+        "input_name": "observation",
+        "output_name": "action",
+        "output": "action",
+        "format": "sb3_dqn",
+        "sha256": "a626696d252c6260733e9c16b4f6d15c2227021d212e4ffaaa0cd164f726c66f"
+      },
+      "n_actions": 18,
+      "profile": "seaquest-noframeskip-v4",
+      "default_model_ii": true
+    }
+  ]
+}

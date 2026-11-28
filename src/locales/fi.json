@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Ladataan rekisteröityjä pelejä…",
   "app.catalogRequestFailed": "Luettelopyyntö epäonnistui ({status})",
   "header.actions": "Sivuston toiminnot",
@@ -59,6 +59,6 @@
   "arena.modelI": "Malli I",
   "arena.modelII": "Malli II",
   "arena.loaded": "Ladattu",
-  "seo.tab.home": "Atari Arena | Arvioi malleja ja pelaa",
+  "seo.tab.home": "Atari RL | Arvioi malleja ja pelaa",
   "seo.tab.game": "Pelaa {game} | {app}"
 }

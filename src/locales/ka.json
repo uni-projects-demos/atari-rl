@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "რეგისტრირებული თამაშები იტვირთება…",
   "app.catalogRequestFailed": "კატალოგის მოთხოვნა ვერ შესრულდა ({status})",
   "header.actions": "საიტის მოქმედებები",
@@ -59,6 +59,6 @@
   "arena.modelI": "მოდელი I",
   "arena.modelII": "მოდელი II",
   "arena.loaded": "ჩატვირთულია",
-  "seo.tab.home": "Atari Arena | შეაფასე მოდელები და ითამაშე",
+  "seo.tab.home": "Atari RL | შეაფასე მოდელები და ითამაშე",
   "seo.tab.game": "ითამაშე {game} | {app}"
 }

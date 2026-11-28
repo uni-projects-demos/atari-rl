@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Laster registrerte spill…",
   "app.catalogRequestFailed": "Katalogforespørselen mislyktes ({status})",
   "header.actions": "Nettstedshandlinger",
@@ -24,7 +24,7 @@
   "arena.uploadAndUseModel": "Last opp",
   "arena.uploading": "Laster opp…",
   "arena.gameSpeed": "Spillhastighet · {fps} FPS",
-  "arena.start": "Spill",
+  "arena.start": "Start",
   "arena.stop": "Stopp",
   "arena.reset": "Tilbakestill",
   "arena.controls": "Kontroller",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modell I",
   "arena.modelII": "Modell II",
   "arena.loaded": "Lastet",
-  "seo.tab.home": "Atari Arena | Evaluer modeller og spill",
+  "seo.tab.home": "Atari RL | Evaluer modeller og spill",
   "seo.tab.game": "Spill {game} | {app}"
 }

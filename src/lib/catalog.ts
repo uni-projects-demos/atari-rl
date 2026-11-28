@@ -10,3 +10,9 @@ export function alphabeticalCatalog(catalog: ResCatalog): ResCatalog {
     ),
   };
 }
+
+export function gameLabelKey(key: string): string {
+  if (key === "ice_hockey") return "icehockey";
+  if (key === "river_raid") return "riverraid";
+  return key;
+}

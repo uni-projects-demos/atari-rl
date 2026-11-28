@@ -37,10 +37,10 @@ jobs:
 
       - name: Install WASM
         run: |
-          cargo install wasm-bindgen-cli --locked --version 0.2.105
+          cargo install wasm-bindgen-cli --locked --version 0.2.130
 
       - name: Verify
-        run: npm run verify:all
+        run: npm run verify
 
       - name: Build
-        run: npm run build
+        run: npm run build:browser

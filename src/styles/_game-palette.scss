@@ -31,6 +31,18 @@ $games: (
     button: #86522e,
     border: #f0eee6,
   ),
+  "river_raid": (
+    background: #8da65d,
+    ink: #182c18,
+    button: #3d5d31,
+    border: #e8d688,
+  ),
+  "seaquest": (
+    background: #529c99,
+    ink: #102c30,
+    button: #215b64,
+    border: #e8d980,
+  ),
   "space_invaders": (
     background: #526d9f,
     ink: #20130a,
@@ -38,6 +50,7 @@ $games: (
     border: #e9dfa6,
   ),
 );
+$games: map.set($games, "ice_hockey", map.get($games, "icehockey"));
 
 :root {
   --page-background: #342114;
@@ -54,10 +67,6 @@ html[data-game="home"] {
   }
 }
 
-html[data-game="ice_hockey"] {
-  --page-background: #{map.get(map.get($games, "icehockey"), background)};
-}
-
 body {
   background: var(--page-background);
 }
@@ -71,13 +80,10 @@ body {
     --game-tile: #{map.get($colors, background)};
     --game-tile-ink: #{map.get($colors, ink)};
     --game-button: #{map.get($colors, button)};
+  }
+
+  .backend-shell[data-game="#{$game}"],
+  .game-card[data-game="#{$game}"] {
     --game-cover-border: #{map.get($colors, border)};
   }
-}
-
-.game-card[data-game="ice_hockey"] {
-  --game-tile: #{map.get(map.get($games, "icehockey"), background)};
-  --game-tile-ink: #{map.get(map.get($games, "icehockey"), ink)};
-  --game-button: #{map.get(map.get($games, "icehockey"), button)};
-  --game-cover-border: #{map.get(map.get($games, "icehockey"), border)};
 }

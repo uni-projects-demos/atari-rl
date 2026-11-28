@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "A’ luchdadh gheamannan clàraichte…",
   "app.catalogRequestFailed": "Dh’fhàillig iarrtas a’ chatalog ({status})",
   "header.actions": "Gnìomhan na làraich",
@@ -40,7 +40,7 @@
   "status.resetting": "Ag ath-shuidheachadh…",
   "status.stopped": "Stadte",
   "status.error": "Mearachd",
-  "error.backendStart": "Cha b’ urrainn don backend am maids seo a thòiseachadh.",
+  "error.backendStart": "Cha b’ urrainn dhan t-siostam an geama seo a thòiseachadh.",
   "error.modelLoad": "Dh’fhàillig luchdadh a’ mhodail",
   "error.upload": "Dh’fhàillig an luchdadh suas",
   "error.game": "Mearachd geama",
@@ -59,6 +59,6 @@
   "arena.modelI": "Modail I",
   "arena.modelII": "Modail II",
   "arena.loaded": "Air a luchdadh",
-  "seo.tab.home": "Atari Arena | Geamannan rim faighinn",
-  "seo.tab.game": "{game} | Cluich | {app}"
+  "seo.tab.home": "Atari RL | Dèan measadh air modailean agus cluich",
+  "seo.tab.game": "Cluich {game} | {app}"
 }

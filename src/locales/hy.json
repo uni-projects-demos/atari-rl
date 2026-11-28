@@ -1,5 +1,5 @@
 {
-  "app.title": "Atari Arena",
+  "app.title": "Atari RL",
   "app.loadingGames": "Բեռնվում են գրանցված խաղերը…",
   "app.catalogRequestFailed": "Կատալոգի հարցումը ձախողվեց ({status})",
   "header.actions": "Կայքի գործողություններ",
@@ -40,7 +40,7 @@
   "status.resetting": "Վերակայվում է…",
   "status.stopped": "Կանգնեցված",
   "status.error": "Սխալ",
-  "error.backendStart": "Backend-ը չկարողացավ սկսել այս մրցամարտը։",
+  "error.backendStart": "Չհաջողվեց սկսել այս մրցամարտը։",
   "error.modelLoad": "Մոդելի բեռնումը ձախողվեց",
   "error.upload": "Վերբեռնումը ձախողվեց",
   "error.game": "Խաղի սխալ",
@@ -59,6 +59,6 @@
   "arena.modelI": "Մոդել I",
   "arena.modelII": "Մոդել II",
   "arena.loaded": "Բեռնված է",
-  "seo.tab.home": "Atari Arena | Գնահատիր մոդելները և խաղա",
+  "seo.tab.home": "Atari RL | Գնահատիր մոդելները և խաղա",
   "seo.tab.game": "Խաղա {game} | {app}"
 }

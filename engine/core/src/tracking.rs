@@ -1,5 +1,5 @@
 use crate::frame::{ATARI_HEIGHT, ATARI_WIDTH, RGB_CHANNELS};
-use crate::{ArenaError, Observation, Result, TrackingKind};
+use crate::{ErrorRL, Observation, Result, TrackingKind};
 const TRACKING_MARGIN: f64 = 3.0;
 const HISTOGRAM_BINS: usize = 256;
 pub trait TrackingPolicy {
@@ -8,7 +8,7 @@ pub trait TrackingPolicy {
     fn tracking_action(&self, frame: &Observation, mirror: bool) -> Result<u32> {
         frame.validate()?;
         if frame.width != ATARI_WIDTH || frame.height != ATARI_HEIGHT {
-            return Err(ArenaError::Inference(
+            return Err(ErrorRL::Inference(
                 "Tracking requires a 160×210 Atari frame".into(),
             ));
         }
